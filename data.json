@@ -1,5 +1,5 @@
 {
- "updated": "03/12 07:30",
+ "updated": "03/12 14:30",
  "days": [
   "2026-12-03",
   "2026-12-04",
@@ -432,7 +432,7 @@
     {
      "gr": "Το μαγεμένο βασίλειο του Χεξ",
      "orig": "Hexed",
-     "imdb": 6.7,
+     "imdb": 6.6,
      "imdb_id": "tt38077943",
      "tag": "μεταγλ.",
      "book": "https://www.cineplexx.gr/film/hexed",
@@ -1123,7 +1123,7 @@
     {
      "gr": "Το μαγεμένο βασίλειο του Χεξ",
      "orig": "Hexed",
-     "imdb": 6.7,
+     "imdb": 6.6,
      "imdb_id": "tt38077943",
      "tag": "μεταγλ.",
      "book": "https://www.villagecinemas.gr/el/movie/to-magemeno-vasileio-tou-chex-(metaglottismeno)?cinemaId=22",
@@ -1478,7 +1478,7 @@
     {
      "gr": "Το μαγεμένο βασίλειο του Χεξ",
      "orig": "Hexed",
-     "imdb": 6.7,
+     "imdb": 6.6,
      "imdb_id": "tt38077943",
      "tag": "μεταγλ.",
      "book": "https://www.villagecinemas.gr/el/movie/to-magemeno-vasileio-tou-chex-(metaglottismeno)?cinemaId=34",
@@ -1565,16 +1565,37 @@
   }
  ],
  "meta": {
-  "tt15799564": {
-   "poster": "/34cSXhoURySA1dRazohc36wJOjT.jpg",
-   "overview": "Λίγο πριν το πραξικόπημα της Χιλής το 1973, οι πράκτορες της CIA Chris και Lee αποστέλλονται από το Σαντιάγο στο Νησί του Πάσχα από τον προϊστάμενό τους, τον MJ. Ανάμεσα στα εμβληματικά αγάλματα του νησιού, και καθώς οι μακροχρόνιοι συνεργάτες παλεύουν με το σκοτεινό παρελθόν τους και τις τρέχουσες συνωμοσίες, ο νέος δεσμός του Chris με δύο επαναστάτριες φοιτήτριες απειλεί να ανατρέψει το ταξίδι όλων σε αυτόν τον απομακρυσμένο παράδεισο.",
+  "tt32890033": {
+   "poster": "/zyVkAF2ndPODAUGcaBKx5zBjZ1B.jpg",
+   "overview": "Αυτή είναι η ξέφρενη, γελοία και απολύτως αληθινή ιστορία για το πώς τα Minions κατέκτησαν το Χόλιγουντ, έγιναν αστέρες του κινηματογράφου, έχασαν τα πάντα, εξαπέλυσαν τέρατα στον κόσμο και μετά ενώθηκαν για να προσπαθήσουν να σώσουν τον πλανήτη από το χάος που τα ίδια μόλις είχαν δημιουργήσει.",
    "genres": [
-    "Κωμωδία",
-    "Αστυνομική",
-    "Θρίλερ"
+    "Περιπέτεια",
+    "Κινούμενα Σχέδια",
+    "Κωμωδία"
    ],
-   "director": "Martin McDonagh",
-   "runtime": 117,
+   "director": "Pierre Coffin",
+   "runtime": 90,
+   "year": 2026
+  },
+  "tt49158617": {
+   "poster": "/2SDUsW6H47ctXQq4OaJyFgYBGTY.jpg",
+   "overview": "Πέντε φίλοι, πρώην συνάδελφοι, οι οποίοι έχουν απολυθεί από μια μεγάλη διαφημιστική εταιρία, αποφασίζουν να παίξουν ένα δελτίο τζόκερ. Το δελτίο κερδίζει τον πρώτο λαχνό. Ό,τι θα επακολουθήσει θα δοκιμάσει τις σχέσεις και τους δεσμούς τους, θα ξεσκεπάσει τα μυστικά και τα ψέματά του καθενός, θα δημιουργήσει συμμαχίες και προδοσίες και θα αλλάξει για πάντα τις ισορροπίες τους.",
+   "genres": [
+    "Δράμα"
+   ],
+   "director": "Kostas Haralambous",
+   "runtime": 120,
+   "year": 2026
+  },
+  "tt36415529": {
+   "poster": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+   "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+   "genres": [
+    "Μουσική",
+    "Δράμα"
+   ],
+   "director": "Tony Gilroy",
+   "runtime": 127,
    "year": 2026
   },
   "tt32558705": {
@@ -1589,14 +1610,37 @@
    "runtime": 159,
    "year": 2026
   },
-  "tt49158617": {
-   "poster": "/2SDUsW6H47ctXQq4OaJyFgYBGTY.jpg",
-   "overview": "Πέντε φίλοι, πρώην συνάδελφοι, οι οποίοι έχουν απολυθεί από μια μεγάλη διαφημιστική εταιρία, αποφασίζουν να παίξουν ένα δελτίο τζόκερ. Το δελτίο κερδίζει τον πρώτο λαχνό. Ό,τι θα επακολουθήσει θα δοκιμάσει τις σχέσεις και τους δεσμούς τους, θα ξεσκεπάσει τα μυστικά και τα ψέματά του καθενός, θα δημιουργήσει συμμαχίες και προδοσίες και θα αλλάξει για πάντα τις ισορροπίες τους.",
+  "tt38773219": {
+   "poster": "/7KXcooHQVG6zfRYl2NxzwqQ6f1d.jpg",
+   "overview": "Χριστούγεννα στο βικτωριανό Λονδίνο. Ο Εμπενίζερ Σκρουτζ είναι ένας άκαρδος και φοβερά φιλάργυρος άνθρωπος χωρίς καμία αγάπη για τον συνάνθρωπο του. Αυτά τα Χριστούγεννα, όμως, θα συμβούν πράγματα πέρα από τη φαντασία που θα αλλάξουν για πάντα τη ζωή του.",
    "genres": [
+    "Φαντασίας",
+    "Κωμωδία"
+   ],
+   "director": "Ti West",
+   "runtime": 115,
+   "year": 2026
+  },
+  "tt34966140": {
+   "poster": "/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
+   "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+   "genres": [
+    "Κωμωδία",
+    "Ρομαντική"
+   ],
+   "director": "John Hamburg",
+   "runtime": 105,
+   "year": 2026
+  },
+  "tt32192760": {
+   "poster": "/zGT8WEHVzGBHAzV5sHJvyFjYgTR.jpg",
+   "overview": "The Obinata Fireworks Shop factory is getting prepared for an administrative action for confiscation tomorrow. It has been six years since Keitaro has been holed up in a closed-down factory creating fireworks by himself, chasing after an illusion of his father who vanished. It is a story about three young people who overcome the extreme weather conditions, disasters and environmental problems imposed on them and establish their own identities.",
+   "genres": [
+    "Κινούμενα Σχέδια",
     "Δράμα"
    ],
-   "director": "Kostas Haralambous",
-   "runtime": 120,
+   "director": "Yoshitoshi Shinomiya",
+   "runtime": 75,
    "year": 2026
   },
   "tt10749760": {
@@ -1621,15 +1665,27 @@
    "runtime": 86,
    "year": 2026
   },
-  "tt32192760": {
-   "poster": "/zGT8WEHVzGBHAzV5sHJvyFjYgTR.jpg",
-   "overview": "The Obinata Fireworks Shop factory is getting prepared for an administrative action for confiscation tomorrow. It has been six years since Keitaro has been holed up in a closed-down factory creating fireworks by himself, chasing after an illusion of his father who vanished. It is a story about three young people who overcome the extreme weather conditions, disasters and environmental problems imposed on them and establish their own identities.",
+  "tt2321555": {
+   "poster": "/ds8aBry1gqhTIp9p7W6LEaOF1WT.jpg",
+   "overview": "Ο διάσημος και αντισυμβατικός ήρωας του Dr. Seuss αναλαμβάνει την πιο δύσκολη αποστολή της καριέρας του για λογαριασμό του Ι.Θ.Φ.Ε. (Ινστιτούτο για τον Θεσμό της Φαντασίας και της Έμπνευσης): να φτιάξει τη διάθεση και να σκορπίσει χαρά στην Γκάμπι και τον Σεμπάστιαν, δύο αδέλφια που δυσκολεύονται να προσαρμοστούν στη νέα τους πόλη. Παρασύροντας τα παιδιά σε ένα επικό, μαγικό ταξίδι γεμάτο σκανταλιές και ανατροπέες, ο αντισυμβατικός Γάτος πρέπει να βρει τον τρόπο να πετύχει τον σκοπό του, καθώς αυτή είναι η τελευταία του ευκαιρία να αποδείξει την αξία του πριν χάσει για πάντα το πολύτιμο, μαγικό του καπέλο.",
    "genres": [
     "Κινούμενα Σχέδια",
-    "Δράμα"
+    "Φαντασίας",
+    "Περιπέτεια"
    ],
-   "director": "Yoshitoshi Shinomiya",
-   "runtime": 75,
+   "director": "Erica Rivinoja, Alessandro Carloni",
+   "runtime": 108,
+   "year": 2026
+  },
+  "tt32432428": {
+   "poster": "/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
+   "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+   "genres": [
+    "Δράση",
+    "Κωμωδία"
+   ],
+   "director": "Tommy Wirkola",
+   "runtime": 110,
    "year": 2026
   },
   "tt38077943": {
@@ -1644,72 +1700,16 @@
    "runtime": 103,
    "year": 2026
   },
-  "tt2321555": {
-   "poster": "/ds8aBry1gqhTIp9p7W6LEaOF1WT.jpg",
-   "overview": "Ο διάσημος και αντισυμβατικός ήρωας του Dr. Seuss αναλαμβάνει την πιο δύσκολη αποστολή της καριέρας του για λογαριασμό του Ι.Θ.Φ.Ε. (Ινστιτούτο για τον Θεσμό της Φαντασίας και της Έμπνευσης): να φτιάξει τη διάθεση και να σκορπίσει χαρά στην Γκάμπι και τον Σεμπάστιαν, δύο αδέλφια που δυσκολεύονται να προσαρμοστούν στη νέα τους πόλη. Παρασύροντας τα παιδιά σε ένα επικό, μαγικό ταξίδι γεμάτο σκανταλιές και ανατροπέες, ο αντισυμβατικός Γάτος πρέπει να βρει τον τρόπο να πετύχει τον σκοπό του, καθώς αυτή είναι η τελευταία του ευκαιρία να αποδείξει την αξία του πριν χάσει για πάντα το πολύτιμο, μαγικό του καπέλο.",
-   "genres": [
-    "Κινούμενα Σχέδια",
-    "Φαντασίας",
-    "Περιπέτεια"
-   ],
-   "director": "Erica Rivinoja, Alessandro Carloni",
-   "runtime": 108,
-   "year": 2026
-  },
-  "tt36415529": {
-   "poster": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-   "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
-   "genres": [
-    "Μουσική",
-    "Δράμα"
-   ],
-   "director": "Tony Gilroy",
-   "runtime": 127,
-   "year": 2026
-  },
-  "tt34966140": {
-   "poster": "/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
-   "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+  "tt15799564": {
+   "poster": "/34cSXhoURySA1dRazohc36wJOjT.jpg",
+   "overview": "Λίγο πριν το πραξικόπημα της Χιλής το 1973, οι πράκτορες της CIA Chris και Lee αποστέλλονται από το Σαντιάγο στο Νησί του Πάσχα από τον προϊστάμενό τους, τον MJ. Ανάμεσα στα εμβληματικά αγάλματα του νησιού, και καθώς οι μακροχρόνιοι συνεργάτες παλεύουν με το σκοτεινό παρελθόν τους και τις τρέχουσες συνωμοσίες, ο νέος δεσμός του Chris με δύο επαναστάτριες φοιτήτριες απειλεί να ανατρέψει το ταξίδι όλων σε αυτόν τον απομακρυσμένο παράδεισο.",
    "genres": [
     "Κωμωδία",
-    "Ρομαντική"
+    "Αστυνομική",
+    "Θρίλερ"
    ],
-   "director": "John Hamburg",
-   "runtime": 105,
-   "year": 2026
-  },
-  "tt32890033": {
-   "poster": "/zyVkAF2ndPODAUGcaBKx5zBjZ1B.jpg",
-   "overview": "Αυτή είναι η ξέφρενη, γελοία και απολύτως αληθινή ιστορία για το πώς τα Minions κατέκτησαν το Χόλιγουντ, έγιναν αστέρες του κινηματογράφου, έχασαν τα πάντα, εξαπέλυσαν τέρατα στον κόσμο και μετά ενώθηκαν για να προσπαθήσουν να σώσουν τον πλανήτη από το χάος που τα ίδια μόλις είχαν δημιουργήσει.",
-   "genres": [
-    "Περιπέτεια",
-    "Κινούμενα Σχέδια",
-    "Κωμωδία"
-   ],
-   "director": "Pierre Coffin",
-   "runtime": 90,
-   "year": 2026
-  },
-  "tt32432428": {
-   "poster": "/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
-   "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
-   "genres": [
-    "Δράση",
-    "Κωμωδία"
-   ],
-   "director": "Tommy Wirkola",
-   "runtime": 110,
-   "year": 2026
-  },
-  "tt38773219": {
-   "poster": "/7KXcooHQVG6zfRYl2NxzwqQ6f1d.jpg",
-   "overview": "Χριστούγεννα στο βικτωριανό Λονδίνο. Ο Εμπενίζερ Σκρουτζ είναι ένας άκαρδος και φοβερά φιλάργυρος άνθρωπος χωρίς καμία αγάπη για τον συνάνθρωπο του. Αυτά τα Χριστούγεννα, όμως, θα συμβούν πράγματα πέρα από τη φαντασία που θα αλλάξουν για πάντα τη ζωή του.",
-   "genres": [
-    "Φαντασίας",
-    "Κωμωδία"
-   ],
-   "director": "Ti West",
-   "runtime": 115,
+   "director": "Martin McDonagh",
+   "runtime": 117,
    "year": 2026
   }
  }
