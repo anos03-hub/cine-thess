@@ -1,5 +1,5 @@
 {
- "updated": "04/12 07:30",
+ "updated": "04/12 14:30",
  "days": [
   "2026-12-04",
   "2026-12-05",
@@ -279,7 +279,7 @@
     {
      "gr": "Άγρια Νύχτα 2",
      "orig": "Violent Night 2",
-     "imdb": null,
+     "imdb": 6.2,
      "imdb_id": "tt32432428",
      "tag": null,
      "book": "https://www.cineplexx.gr/film/violent-night-2",
@@ -574,7 +574,7 @@
     {
      "gr": "Άγρια Νύχτα 2",
      "orig": "Violent Night 2",
-     "imdb": null,
+     "imdb": 6.2,
      "imdb_id": "tt32432428",
      "tag": null,
      "book": "https://www.villagecinemas.gr/el/movie/agria-nychta-2-violent-night-2?cinemaId=22",
@@ -1174,7 +1174,7 @@
     {
      "gr": "Άγρια Νύχτα 2",
      "orig": "Violent Night 2",
-     "imdb": null,
+     "imdb": 6.2,
      "imdb_id": "tt32432428",
      "tag": null,
      "book": "https://www.villagecinemas.gr/el/movie/agria-nychta-2-violent-night-2?cinemaId=34",
@@ -1445,28 +1445,6 @@
   }
  ],
  "meta": {
-  "tt38773219": {
-   "poster": "/7KXcooHQVG6zfRYl2NxzwqQ6f1d.jpg",
-   "overview": "Χριστούγεννα στο βικτωριανό Λονδίνο. Ο Εμπενίζερ Σκρουτζ είναι ένας άκαρδος και φοβερά φιλάργυρος άνθρωπος χωρίς καμία αγάπη για τον συνάνθρωπο του. Αυτά τα Χριστούγεννα, όμως, θα συμβούν πράγματα πέρα από τη φαντασία που θα αλλάξουν για πάντα τη ζωή του.",
-   "genres": [
-    "Φαντασίας",
-    "Κωμωδία"
-   ],
-   "director": "Ti West",
-   "runtime": 115,
-   "year": 2026
-  },
-  "tt32192760": {
-   "poster": "/zGT8WEHVzGBHAzV5sHJvyFjYgTR.jpg",
-   "overview": "The Obinata Fireworks Shop factory is getting prepared for an administrative action for confiscation tomorrow. It has been six years since Keitaro has been holed up in a closed-down factory creating fireworks by himself, chasing after an illusion of his father who vanished. It is a story about three young people who overcome the extreme weather conditions, disasters and environmental problems imposed on them and establish their own identities.",
-   "genres": [
-    "Κινούμενα Σχέδια",
-    "Δράμα"
-   ],
-   "director": "Yoshitoshi Shinomiya",
-   "runtime": 75,
-   "year": 2026
-  },
   "tt49158617": {
    "poster": "/2SDUsW6H47ctXQq4OaJyFgYBGTY.jpg",
    "overview": "Πέντε φίλοι, πρώην συνάδελφοι, οι οποίοι έχουν απολυθεί από μια μεγάλη διαφημιστική εταιρία, αποφασίζουν να παίξουν ένα δελτίο τζόκερ. Το δελτίο κερδίζει τον πρώτο λαχνό. Ό,τι θα επακολουθήσει θα δοκιμάσει τις σχέσεις και τους δεσμούς τους, θα ξεσκεπάσει τα μυστικά και τα ψέματά του καθενός, θα δημιουργήσει συμμαχίες και προδοσίες και θα αλλάξει για πάντα τις ισορροπίες τους.",
@@ -1475,17 +1453,6 @@
    ],
    "director": "Kostas Haralambous",
    "runtime": 120,
-   "year": 2026
-  },
-  "tt34966140": {
-   "poster": "/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
-   "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
-   "genres": [
-    "Κωμωδία",
-    "Ρομαντική"
-   ],
-   "director": "John Hamburg",
-   "runtime": 105,
    "year": 2026
   },
   "tt15799564": {
@@ -1500,16 +1467,16 @@
    "runtime": 117,
    "year": 2026
   },
-  "tt2321555": {
-   "poster": "/ds8aBry1gqhTIp9p7W6LEaOF1WT.jpg",
-   "overview": "Ο διάσημος και αντισυμβατικός ήρωας του Dr. Seuss αναλαμβάνει την πιο δύσκολη αποστολή της καριέρας του για λογαριασμό του Ι.Θ.Φ.Ε. (Ινστιτούτο για τον Θεσμό της Φαντασίας και της Έμπνευσης): να φτιάξει τη διάθεση και να σκορπίσει χαρά στην Γκάμπι και τον Σεμπάστιαν, δύο αδέλφια που δυσκολεύονται να προσαρμοστούν στη νέα τους πόλη. Παρασύροντας τα παιδιά σε ένα επικό, μαγικό ταξίδι γεμάτο σκανταλιές και ανατροπέες, ο αντισυμβατικός Γάτος πρέπει να βρει τον τρόπο να πετύχει τον σκοπό του, καθώς αυτή είναι η τελευταία του ευκαιρία να αποδείξει την αξία του πριν χάσει για πάντα το πολύτιμο, μαγικό του καπέλο.",
+  "tt38077943": {
+   "poster": "/hq1LNAutuvC7a1jW1CBLxtKiLVr.jpg",
+   "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
    "genres": [
+    "Περιπέτεια",
     "Κινούμενα Σχέδια",
-    "Φαντασίας",
-    "Περιπέτεια"
+    "Οικογενειακή"
    ],
-   "director": "Erica Rivinoja, Alessandro Carloni",
-   "runtime": 108,
+   "director": "Jason Hand, Fawn Veerasunthorn",
+   "runtime": 103,
    "year": 2026
   },
   "tt32890033": {
@@ -1524,28 +1491,59 @@
    "runtime": 90,
    "year": 2026
   },
-  "tt32558705": {
-   "poster": "/dquCRLK82My9p4jQfkNtee2AlQy.jpg",
-   "overview": "24 χρόνια πριν από τα γνωστά γεγονότα, ο 16χρονος Χέιμιτς από την Περιοχή 12 ξεκινάει το πρωί του Θερισμού για τους 50ούς Αγώνες Πείνας. Πρόκειται για τη δεύτερη Ειδική Διοργάνωση και τους μεγαλύτερους Αγώνες μέχρι εκείνη τη στιγμή, με διπλάσιο αριθμό φόρων. Μέσα στην Αρένα, ο Χέιμιτς σχηματίζει μια απρόσμενη συμμαχία με τη Μέισιλι, επίσης φόρο από την Περιοχή 12, και ενώνει τις δυνάμεις του με μια ομάδα αποφασισμένη να αμφισβητήσει την εξουσία της Κάπιτολ και του προέδρου Σνόου. Καθώς η μάχη για την επιβίωση κορυφώνεται, ο Χέιμιτς ρισκάρει τα πάντα για να υπονομεύσει τους Αγώνες εκ των έσω, ανάβοντας τη σπίθα μιας επανάστασης που θα αλλάξει για πάντα την Πάνεμ.",
+  "tt38773219": {
+   "poster": "/7KXcooHQVG6zfRYl2NxzwqQ6f1d.jpg",
+   "overview": "Χριστούγεννα στο βικτωριανό Λονδίνο. Ο Εμπενίζερ Σκρουτζ είναι ένας άκαρδος και φοβερά φιλάργυρος άνθρωπος χωρίς καμία αγάπη για τον συνάνθρωπο του. Αυτά τα Χριστούγεννα, όμως, θα συμβούν πράγματα πέρα από τη φαντασία που θα αλλάξουν για πάντα τη ζωή του.",
    "genres": [
-    "Επ. Φαντασίας",
-    "Δράση",
-    "Περιπέτεια"
+    "Φαντασίας",
+    "Κωμωδία"
    ],
-   "director": "Francis Lawrence",
-   "runtime": 159,
+   "director": "Ti West",
+   "runtime": 115,
    "year": 2026
   },
-  "tt38077943": {
-   "poster": "/hq1LNAutuvC7a1jW1CBLxtKiLVr.jpg",
-   "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+  "tt32243339": {
+   "poster": "/p6PFYB8TSFrVcF2eFTIt39cL4eK.jpg",
+   "overview": "The irreductible Gauls are turned into harmless children after a rare youth elixir accidentally ends up into the magic potion. To find the antidote and save the village from the Romans attack, Asterix and Obelix embark on a crazy journey to the far away Kingdom of Nubia.",
    "genres": [
-    "Περιπέτεια",
     "Κινούμενα Σχέδια",
-    "Οικογενειακή"
+    "Περιπέτεια",
+    "Κωμωδία"
    ],
-   "director": "Jason Hand, Fawn Veerasunthorn",
-   "runtime": 103,
+   "director": "Alexandre Heboyan",
+   "runtime": 86,
+   "year": 2026
+  },
+  "tt34966140": {
+   "poster": "/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
+   "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+   "genres": [
+    "Κωμωδία",
+    "Ρομαντική"
+   ],
+   "director": "John Hamburg",
+   "runtime": 105,
+   "year": 2026
+  },
+  "tt10749760": {
+   "poster": "/rDObNbDBvYoUwexAUdfqpyMBZES.jpg",
+   "overview": "Στην Τυνησία του 2011, δύο γονείς πέφτουν θύματα τρομοκρατικής επίθεσης η οποία αφήνει βαριά τραυματισμένο το γιο τους. Τότε ξεκινούν έναν αγώνα ενάντια στο χρόνο για να σώσουν το παιδί αλλά και τη σχέση τους.",
+   "genres": [
+    "Δράμα"
+   ],
+   "director": "Mehdi M. Barsaoui",
+   "runtime": 96,
+   "year": 2020
+  },
+  "tt32192760": {
+   "poster": "/zGT8WEHVzGBHAzV5sHJvyFjYgTR.jpg",
+   "overview": "The Obinata Fireworks Shop factory is getting prepared for an administrative action for confiscation tomorrow. It has been six years since Keitaro has been holed up in a closed-down factory creating fireworks by himself, chasing after an illusion of his father who vanished. It is a story about three young people who overcome the extreme weather conditions, disasters and environmental problems imposed on them and establish their own identities.",
+   "genres": [
+    "Κινούμενα Σχέδια",
+    "Δράμα"
+   ],
+   "director": "Yoshitoshi Shinomiya",
+   "runtime": 75,
    "year": 2026
   },
   "tt32432428": {
@@ -1559,16 +1557,6 @@
    "runtime": 110,
    "year": 2026
   },
-  "tt10749760": {
-   "poster": "/rDObNbDBvYoUwexAUdfqpyMBZES.jpg",
-   "overview": "Στην Τυνησία του 2011, δύο γονείς πέφτουν θύματα τρομοκρατικής επίθεσης η οποία αφήνει βαριά τραυματισμένο το γιο τους. Τότε ξεκινούν έναν αγώνα ενάντια στο χρόνο για να σώσουν το παιδί αλλά και τη σχέση τους.",
-   "genres": [
-    "Δράμα"
-   ],
-   "director": "Mehdi M. Barsaoui",
-   "runtime": 96,
-   "year": 2020
-  },
   "tt36415529": {
    "poster": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
    "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
@@ -1580,16 +1568,28 @@
    "runtime": 127,
    "year": 2026
   },
-  "tt32243339": {
-   "poster": "/p6PFYB8TSFrVcF2eFTIt39cL4eK.jpg",
-   "overview": "The irreductible Gauls are turned into harmless children after a rare youth elixir accidentally ends up into the magic potion. To find the antidote and save the village from the Romans attack, Asterix and Obelix embark on a crazy journey to the far away Kingdom of Nubia.",
+  "tt2321555": {
+   "poster": "/ds8aBry1gqhTIp9p7W6LEaOF1WT.jpg",
+   "overview": "Ο διάσημος και αντισυμβατικός ήρωας του Dr. Seuss αναλαμβάνει την πιο δύσκολη αποστολή της καριέρας του για λογαριασμό του Ι.Θ.Φ.Ε. (Ινστιτούτο για τον Θεσμό της Φαντασίας και της Έμπνευσης): να φτιάξει τη διάθεση και να σκορπίσει χαρά στην Γκάμπι και τον Σεμπάστιαν, δύο αδέλφια που δυσκολεύονται να προσαρμοστούν στη νέα τους πόλη. Παρασύροντας τα παιδιά σε ένα επικό, μαγικό ταξίδι γεμάτο σκανταλιές και ανατροπέες, ο αντισυμβατικός Γάτος πρέπει να βρει τον τρόπο να πετύχει τον σκοπό του, καθώς αυτή είναι η τελευταία του ευκαιρία να αποδείξει την αξία του πριν χάσει για πάντα το πολύτιμο, μαγικό του καπέλο.",
    "genres": [
     "Κινούμενα Σχέδια",
-    "Περιπέτεια",
-    "Κωμωδία"
+    "Φαντασίας",
+    "Περιπέτεια"
    ],
-   "director": "Alexandre Heboyan",
-   "runtime": 86,
+   "director": "Erica Rivinoja, Alessandro Carloni",
+   "runtime": 108,
+   "year": 2026
+  },
+  "tt32558705": {
+   "poster": "/dquCRLK82My9p4jQfkNtee2AlQy.jpg",
+   "overview": "24 χρόνια πριν από τα γνωστά γεγονότα, ο 16χρονος Χέιμιτς από την Περιοχή 12 ξεκινάει το πρωί του Θερισμού για τους 50ούς Αγώνες Πείνας. Πρόκειται για τη δεύτερη Ειδική Διοργάνωση και τους μεγαλύτερους Αγώνες μέχρι εκείνη τη στιγμή, με διπλάσιο αριθμό φόρων. Μέσα στην Αρένα, ο Χέιμιτς σχηματίζει μια απρόσμενη συμμαχία με τη Μέισιλι, επίσης φόρο από την Περιοχή 12, και ενώνει τις δυνάμεις του με μια ομάδα αποφασισμένη να αμφισβητήσει την εξουσία της Κάπιτολ και του προέδρου Σνόου. Καθώς η μάχη για την επιβίωση κορυφώνεται, ο Χέιμιτς ρισκάρει τα πάντα για να υπονομεύσει τους Αγώνες εκ των έσω, ανάβοντας τη σπίθα μιας επανάστασης που θα αλλάξει για πάντα την Πάνεμ.",
+   "genres": [
+    "Επ. Φαντασίας",
+    "Δράση",
+    "Περιπέτεια"
+   ],
+   "director": "Francis Lawrence",
+   "runtime": 159,
    "year": 2026
   }
  }
