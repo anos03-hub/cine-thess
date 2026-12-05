@@ -1,13 +1,13 @@
 {
- "updated": "04/12 14:30",
+ "updated": "05/12 07:30",
  "days": [
-  "2026-12-04",
   "2026-12-05",
   "2026-12-06",
   "2026-12-07",
   "2026-12-08",
   "2026-12-09",
-  "2026-12-10"
+  "2026-12-10",
+  "2026-12-11"
  ],
  "cinemas": [
   {
@@ -25,7 +25,7 @@
    "area": "Εθν. Αμύνης & Σβώλου",
    "tickets": "https://www.more.com/gr-el/tickets/cinema/festival/kinimatografos-makedonikon/",
    "via": "more.com",
-   "note": "Δεν βρέθηκε αναρτημένο πρόγραμμα για αυτές τις ημέρες.",
+   "note": "Δεν υπάρχει ακόμα αυτόματη πηγή για αυτό το σινεμά.",
    "films": []
   },
   {
@@ -34,7 +34,7 @@
    "area": "Ι. Μιχαήλ 8",
    "tickets": "https://www.more.com/gr-el/tickets/cinema/kinimatografos-bakoura/",
    "via": "more.com",
-   "note": "Δεν βρέθηκε αναρτημένο πρόγραμμα για αυτές τις ημέρες.",
+   "note": "Δεν υπάρχει ακόμα αυτόματη πηγή για αυτό το σινεμά.",
    "films": []
   },
   {
@@ -43,7 +43,7 @@
    "area": "Βασ. Όλγας 150",
    "tickets": "https://cometogether.live/el/organizers/kinimatografos-kolossaion",
    "via": "cometogether.live",
-   "note": "Πρόγραμμα αναρτημένο έως 9/12.",
+   "note": "Οι πηγές δεν απάντησαν σήμερα· εμφανίζεται το πρόγραμμα της τελευταίας επιτυχημένης ενημέρωσης (04/12 14:30).",
    "films": [
     {
      "gr": "Wild Horse Nine",
@@ -182,7 +182,7 @@
    "area": "Σαρανταπόρου 4",
    "tickets": "https://www.more.com/gr-el/tickets/cinemas/therina-cinema/apollon/",
    "via": "more.com",
-   "note": "Δεν βρέθηκε αναρτημένο πρόγραμμα για αυτές τις ημέρες.",
+   "note": "Δεν υπάρχει ακόμα αυτόματη πηγή για αυτό το σινεμά.",
    "films": []
   },
   {
@@ -225,10 +225,6 @@
       {
        "hall": "Αίθ. 1 IMAX",
        "days": {
-        "2026-12-04": [
-         "18:20",
-         "21:30"
-        ],
         "2026-12-05": [
          "18:20",
          "21:30"
@@ -254,9 +250,6 @@
       {
        "hall": "Αίθ. 7",
        "days": {
-        "2026-12-04": [
-         "20:45"
-        ],
         "2026-12-05": [
          "20:45"
         ],
@@ -287,10 +280,6 @@
       {
        "hall": "Αίθ. 4",
        "days": {
-        "2026-12-04": [
-         "21:10",
-         "23:20"
-        ],
         "2026-12-05": [
          "21:10",
          "23:20"
@@ -339,9 +328,6 @@
       {
        "hall": "Αίθ. 7",
        "days": {
-        "2026-12-04": [
-         "18:40"
-        ],
         "2026-12-05": [
          "16:50",
          "18:40"
@@ -374,10 +360,6 @@
       {
        "hall": "Αίθ. 6",
        "days": {
-        "2026-12-04": [
-         "19:30",
-         "21:50"
-        ],
         "2026-12-05": [
          "19:30",
          "21:50"
@@ -413,9 +395,6 @@
       {
        "hall": "Αίθ. 4",
        "days": {
-        "2026-12-04": [
-         "19:00"
-        ],
         "2026-12-05": [
          "16:30",
          "19:00"
@@ -438,9 +417,6 @@
       {
        "hall": "Αίθ. 5",
        "days": {
-        "2026-12-04": [
-         "18:00"
-        ],
         "2026-12-05": [
          "18:00"
         ],
@@ -471,10 +447,6 @@
       {
        "hall": "Αίθ. 5",
        "days": {
-        "2026-12-04": [
-         "20:15",
-         "22:30"
-        ],
         "2026-12-05": [
          "20:15",
          "22:30"
@@ -520,9 +492,6 @@
       {
        "hall": "Αίθ. 1",
        "days": {
-        "2026-12-04": [
-         "20:30"
-        ],
         "2026-12-05": [
          "20:30"
         ],
@@ -543,10 +512,6 @@
       {
        "hall": "Αίθ. 4",
        "days": {
-        "2026-12-04": [
-         "18:30",
-         "21:50"
-        ],
         "2026-12-05": [
          "18:30",
          "21:50"
@@ -582,9 +547,6 @@
       {
        "hall": "Comfort 10",
        "days": {
-        "2026-12-04": [
-         "21:40"
-        ],
         "2026-12-05": [
          "21:40"
         ],
@@ -614,10 +576,6 @@
       {
        "hall": "Αίθ. 5",
        "days": {
-        "2026-12-04": [
-         "20:45",
-         "23:15"
-        ],
         "2026-12-05": [
          "20:45",
          "23:15"
@@ -642,7 +600,7 @@
      ]
     },
     {
-     "gr": "Αστερίξ: Το Βασίλειο της Νουβίας",
+     "gr": "Αστερίξ: το Βασίλειο της Νουβιας",
      "orig": "",
      "imdb": null,
      "imdb_id": null,
@@ -652,9 +610,6 @@
       {
        "hall": "Kids 9",
        "days": {
-        "2026-12-04": [
-         "20:30"
-        ],
         "2026-12-05": [
          "15:50",
          "20:30"
@@ -677,9 +632,6 @@
       {
        "hall": "Αίθ. 3",
        "days": {
-        "2026-12-04": [
-         "17:40"
-        ],
         "2026-12-05": [
          "13:10",
          "15:30",
@@ -704,9 +656,6 @@
       {
        "hall": "Αίθ. 5",
        "days": {
-        "2026-12-04": [
-         "18:40"
-        ],
         "2026-12-05": [
          "14:20",
          "16:30",
@@ -732,9 +681,6 @@
       {
        "hall": "Αίθ. 7",
        "days": {
-        "2026-12-04": [
-         "20:15"
-        ],
         "2026-12-05": [
          "20:15"
         ],
@@ -755,7 +701,7 @@
      ]
     },
     {
-     "gr": "Αστερίξ: Το Βασίλειο της Νουβίας",
+     "gr": "Αστερίξ: το Βασίλειο της Νουβιας",
      "orig": "",
      "imdb": null,
      "imdb_id": null,
@@ -765,9 +711,6 @@
       {
        "hall": "Kids 9",
        "days": {
-        "2026-12-04": [
-         "22:40"
-        ],
         "2026-12-05": [
          "22:40"
         ],
@@ -801,9 +744,6 @@
       {
        "hall": "Αίθ. 2",
        "days": {
-        "2026-12-04": [
-         "17:00"
-        ],
         "2026-12-05": [
          "14:45"
         ],
@@ -824,9 +764,6 @@
       {
        "hall": "Αίθ. 7",
        "days": {
-        "2026-12-04": [
-         "22:30"
-        ],
         "2026-12-05": [
          "22:30"
         ],
@@ -857,10 +794,6 @@
       {
        "hall": "Αίθ. 2",
        "days": {
-        "2026-12-04": [
-         "19:15",
-         "22:00"
-        ],
         "2026-12-05": [
          "19:15",
          "22:00"
@@ -914,9 +847,6 @@
       {
        "hall": "Αίθ. 1",
        "days": {
-        "2026-12-04": [
-         "18:00"
-        ],
         "2026-12-05": [
          "18:00"
         ],
@@ -947,9 +877,6 @@
       {
        "hall": "Comfort 10",
        "days": {
-        "2026-12-04": [
-         "19:00"
-        ],
         "2026-12-05": [
          "14:00",
          "16:30",
@@ -974,10 +901,6 @@
       {
        "hall": "V-Max 6",
        "days": {
-        "2026-12-04": [
-         "18:15",
-         "21:10"
-        ],
         "2026-12-05": [
          "15:20",
          "18:15",
@@ -1006,10 +929,6 @@
       {
        "hall": "Αίθ. 3",
        "days": {
-        "2026-12-04": [
-         "19:45",
-         "22:20"
-        ],
         "2026-12-05": [
          "19:45",
          "22:20"
@@ -1041,9 +960,6 @@
       {
        "hall": "Kids 9",
        "days": {
-        "2026-12-04": [
-         "18:00"
-        ],
         "2026-12-05": [
          "18:00"
         ],
@@ -1087,9 +1003,6 @@
       {
        "hall": "Αίθ. 7",
        "days": {
-        "2026-12-04": [
-         "17:50"
-        ],
         "2026-12-05": [
          "15:00",
          "17:50"
@@ -1131,10 +1044,6 @@
       {
        "hall": "Αίθ. 8",
        "days": {
-        "2026-12-04": [
-         "19:00",
-         "21:30"
-        ],
         "2026-12-05": [
          "16:15",
          "19:00",
@@ -1182,9 +1091,6 @@
       {
        "hall": "Αίθ. 4",
        "days": {
-        "2026-12-04": [
-         "22:30"
-        ],
         "2026-12-05": [
          "22:30"
         ],
@@ -1205,7 +1111,7 @@
      ]
     },
     {
-     "gr": "Αστερίξ: Το Βασίλειο της Νουβίας",
+     "gr": "Αστερίξ: το Βασίλειο της Νουβιας",
      "orig": "",
      "imdb": null,
      "imdb_id": null,
@@ -1236,9 +1142,6 @@
       {
        "hall": "Αίθ. 4",
        "days": {
-        "2026-12-04": [
-         "18:00"
-        ],
         "2026-12-07": [
          "18:00"
         ],
@@ -1263,10 +1166,6 @@
       {
        "hall": "Αίθ. 9",
        "days": {
-        "2026-12-04": [
-         "19:00",
-         "21:40"
-        ],
         "2026-12-05": [
          "19:00",
          "21:40"
@@ -1335,10 +1234,6 @@
       {
        "hall": "Αίθ. 2",
        "days": {
-        "2026-12-04": [
-         "18:10",
-         "20:40"
-        ],
         "2026-12-05": [
          "20:40"
         ],
@@ -1372,9 +1267,6 @@
       {
        "hall": "Αίθ. 3",
        "days": {
-        "2026-12-04": [
-         "18:50"
-        ],
         "2026-12-05": [
          "16:30",
          "18:50"
@@ -1419,9 +1311,6 @@
       {
        "hall": "Αίθ. 4",
        "days": {
-        "2026-12-04": [
-         "20:00"
-        ],
         "2026-12-05": [
          "20:00"
         ],
@@ -1455,28 +1344,15 @@
    "runtime": 120,
    "year": 2026
   },
-  "tt15799564": {
-   "poster": "/34cSXhoURySA1dRazohc36wJOjT.jpg",
-   "overview": "Λίγο πριν το πραξικόπημα της Χιλής το 1973, οι πράκτορες της CIA Chris και Lee αποστέλλονται από το Σαντιάγο στο Νησί του Πάσχα από τον προϊστάμενό τους, τον MJ. Ανάμεσα στα εμβληματικά αγάλματα του νησιού, και καθώς οι μακροχρόνιοι συνεργάτες παλεύουν με το σκοτεινό παρελθόν τους και τις τρέχουσες συνωμοσίες, ο νέος δεσμός του Chris με δύο επαναστάτριες φοιτήτριες απειλεί να ανατρέψει το ταξίδι όλων σε αυτόν τον απομακρυσμένο παράδεισο.",
+  "tt34966140": {
+   "poster": "/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
+   "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
    "genres": [
     "Κωμωδία",
-    "Αστυνομική",
-    "Θρίλερ"
+    "Ρομαντική"
    ],
-   "director": "Martin McDonagh",
-   "runtime": 117,
-   "year": 2026
-  },
-  "tt38077943": {
-   "poster": "/hq1LNAutuvC7a1jW1CBLxtKiLVr.jpg",
-   "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-   "genres": [
-    "Περιπέτεια",
-    "Κινούμενα Σχέδια",
-    "Οικογενειακή"
-   ],
-   "director": "Jason Hand, Fawn Veerasunthorn",
-   "runtime": 103,
+   "director": "John Hamburg",
+   "runtime": 105,
    "year": 2026
   },
   "tt32890033": {
@@ -1502,50 +1378,6 @@
    "runtime": 115,
    "year": 2026
   },
-  "tt32243339": {
-   "poster": "/p6PFYB8TSFrVcF2eFTIt39cL4eK.jpg",
-   "overview": "The irreductible Gauls are turned into harmless children after a rare youth elixir accidentally ends up into the magic potion. To find the antidote and save the village from the Romans attack, Asterix and Obelix embark on a crazy journey to the far away Kingdom of Nubia.",
-   "genres": [
-    "Κινούμενα Σχέδια",
-    "Περιπέτεια",
-    "Κωμωδία"
-   ],
-   "director": "Alexandre Heboyan",
-   "runtime": 86,
-   "year": 2026
-  },
-  "tt34966140": {
-   "poster": "/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
-   "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
-   "genres": [
-    "Κωμωδία",
-    "Ρομαντική"
-   ],
-   "director": "John Hamburg",
-   "runtime": 105,
-   "year": 2026
-  },
-  "tt10749760": {
-   "poster": "/rDObNbDBvYoUwexAUdfqpyMBZES.jpg",
-   "overview": "Στην Τυνησία του 2011, δύο γονείς πέφτουν θύματα τρομοκρατικής επίθεσης η οποία αφήνει βαριά τραυματισμένο το γιο τους. Τότε ξεκινούν έναν αγώνα ενάντια στο χρόνο για να σώσουν το παιδί αλλά και τη σχέση τους.",
-   "genres": [
-    "Δράμα"
-   ],
-   "director": "Mehdi M. Barsaoui",
-   "runtime": 96,
-   "year": 2020
-  },
-  "tt32192760": {
-   "poster": "/zGT8WEHVzGBHAzV5sHJvyFjYgTR.jpg",
-   "overview": "The Obinata Fireworks Shop factory is getting prepared for an administrative action for confiscation tomorrow. It has been six years since Keitaro has been holed up in a closed-down factory creating fireworks by himself, chasing after an illusion of his father who vanished. It is a story about three young people who overcome the extreme weather conditions, disasters and environmental problems imposed on them and establish their own identities.",
-   "genres": [
-    "Κινούμενα Σχέδια",
-    "Δράμα"
-   ],
-   "director": "Yoshitoshi Shinomiya",
-   "runtime": 75,
-   "year": 2026
-  },
   "tt32432428": {
    "poster": "/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
    "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
@@ -1555,17 +1387,6 @@
    ],
    "director": "Tommy Wirkola",
    "runtime": 110,
-   "year": 2026
-  },
-  "tt36415529": {
-   "poster": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-   "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
-   "genres": [
-    "Μουσική",
-    "Δράμα"
-   ],
-   "director": "Tony Gilroy",
-   "runtime": 127,
    "year": 2026
   },
   "tt2321555": {
@@ -1580,6 +1401,41 @@
    "runtime": 108,
    "year": 2026
   },
+  "tt38077943": {
+   "poster": "/hq1LNAutuvC7a1jW1CBLxtKiLVr.jpg",
+   "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+   "genres": [
+    "Περιπέτεια",
+    "Κινούμενα Σχέδια",
+    "Οικογενειακή"
+   ],
+   "director": "Jason Hand, Fawn Veerasunthorn",
+   "runtime": 103,
+   "year": 2026
+  },
+  "tt32243339": {
+   "poster": "/p6PFYB8TSFrVcF2eFTIt39cL4eK.jpg",
+   "overview": "The irreductible Gauls are turned into harmless children after a rare youth elixir accidentally ends up into the magic potion. To find the antidote and save the village from the Romans attack, Asterix and Obelix embark on a crazy journey to the far away Kingdom of Nubia.",
+   "genres": [
+    "Κινούμενα Σχέδια",
+    "Περιπέτεια",
+    "Κωμωδία"
+   ],
+   "director": "Alexandre Heboyan",
+   "runtime": 86,
+   "year": 2026
+  },
+  "tt32192760": {
+   "poster": "/zGT8WEHVzGBHAzV5sHJvyFjYgTR.jpg",
+   "overview": "The Obinata Fireworks Shop factory is getting prepared for an administrative action for confiscation tomorrow. It has been six years since Keitaro has been holed up in a closed-down factory creating fireworks by himself, chasing after an illusion of his father who vanished. It is a story about three young people who overcome the extreme weather conditions, disasters and environmental problems imposed on them and establish their own identities.",
+   "genres": [
+    "Κινούμενα Σχέδια",
+    "Δράμα"
+   ],
+   "director": "Yoshitoshi Shinomiya",
+   "runtime": 75,
+   "year": 2026
+  },
   "tt32558705": {
    "poster": "/dquCRLK82My9p4jQfkNtee2AlQy.jpg",
    "overview": "24 χρόνια πριν από τα γνωστά γεγονότα, ο 16χρονος Χέιμιτς από την Περιοχή 12 ξεκινάει το πρωί του Θερισμού για τους 50ούς Αγώνες Πείνας. Πρόκειται για τη δεύτερη Ειδική Διοργάνωση και τους μεγαλύτερους Αγώνες μέχρι εκείνη τη στιγμή, με διπλάσιο αριθμό φόρων. Μέσα στην Αρένα, ο Χέιμιτς σχηματίζει μια απρόσμενη συμμαχία με τη Μέισιλι, επίσης φόρο από την Περιοχή 12, και ενώνει τις δυνάμεις του με μια ομάδα αποφασισμένη να αμφισβητήσει την εξουσία της Κάπιτολ και του προέδρου Σνόου. Καθώς η μάχη για την επιβίωση κορυφώνεται, ο Χέιμιτς ρισκάρει τα πάντα για να υπονομεύσει τους Αγώνες εκ των έσω, ανάβοντας τη σπίθα μιας επανάστασης που θα αλλάξει για πάντα την Πάνεμ.",
@@ -1591,6 +1447,39 @@
    "director": "Francis Lawrence",
    "runtime": 159,
    "year": 2026
+  },
+  "tt15799564": {
+   "poster": "/34cSXhoURySA1dRazohc36wJOjT.jpg",
+   "overview": "Λίγο πριν το πραξικόπημα της Χιλής το 1973, οι πράκτορες της CIA Chris και Lee αποστέλλονται από το Σαντιάγο στο Νησί του Πάσχα από τον προϊστάμενό τους, τον MJ. Ανάμεσα στα εμβληματικά αγάλματα του νησιού, και καθώς οι μακροχρόνιοι συνεργάτες παλεύουν με το σκοτεινό παρελθόν τους και τις τρέχουσες συνωμοσίες, ο νέος δεσμός του Chris με δύο επαναστάτριες φοιτήτριες απειλεί να ανατρέψει το ταξίδι όλων σε αυτόν τον απομακρυσμένο παράδεισο.",
+   "genres": [
+    "Κωμωδία",
+    "Αστυνομική",
+    "Θρίλερ"
+   ],
+   "director": "Martin McDonagh",
+   "runtime": 117,
+   "year": 2026
+  },
+  "tt36415529": {
+   "poster": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+   "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+   "genres": [
+    "Μουσική",
+    "Δράμα"
+   ],
+   "director": "Tony Gilroy",
+   "runtime": 127,
+   "year": 2026
+  },
+  "tt10749760": {
+   "poster": "/rDObNbDBvYoUwexAUdfqpyMBZES.jpg",
+   "overview": "Στην Τυνησία του 2011, δύο γονείς πέφτουν θύματα τρομοκρατικής επίθεσης η οποία αφήνει βαριά τραυματισμένο το γιο τους. Τότε ξεκινούν έναν αγώνα ενάντια στο χρόνο για να σώσουν το παιδί αλλά και τη σχέση τους.",
+   "genres": [
+    "Δράμα"
+   ],
+   "director": "Mehdi M. Barsaoui",
+   "runtime": 96,
+   "year": 2020
   }
  }
 }
