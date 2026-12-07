@@ -1,13 +1,13 @@
 {
- "updated": "06/12 14:30",
+ "updated": "07/12 07:30",
  "days": [
-  "2026-12-06",
   "2026-12-07",
   "2026-12-08",
   "2026-12-09",
   "2026-12-10",
   "2026-12-11",
-  "2026-12-12"
+  "2026-12-12",
+  "2026-12-13"
  ],
  "cinemas": [
   {
@@ -46,24 +46,6 @@
      ]
     },
     {
-     "gr": "Digger",
-     "orig": "Digger",
-     "imdb": 7.5,
-     "imdb_id": "tt31450459",
-     "tag": null,
-     "book": null,
-     "shows": [
-      {
-       "hall": "",
-       "days": {
-        "2026-12-06": [
-         "21:30"
-        ]
-       }
-      }
-     ]
-    },
-    {
      "gr": "Βεεμώθ!",
      "orig": "Behemoth!",
      "imdb": 7.1,
@@ -74,9 +56,6 @@
       {
        "hall": "",
        "days": {
-        "2026-12-06": [
-         "19:00"
-        ],
         "2026-12-07": [
          "21:30"
         ],
@@ -101,9 +80,6 @@
       {
        "hall": "",
        "days": {
-        "2026-12-06": [
-         "16:30"
-        ],
         "2026-12-07": [
          "19:00"
         ],
@@ -112,24 +88,6 @@
         ],
         "2026-12-09": [
          "19:00"
-        ]
-       }
-      }
-     ]
-    },
-    {
-     "gr": "Οι δαιμονισμένες",
-     "orig": "The Devils",
-     "imdb": 7.8,
-     "imdb_id": "tt0066993",
-     "tag": null,
-     "book": null,
-     "shows": [
-      {
-       "hall": "",
-       "days": {
-        "2026-12-06": [
-         "14:30"
         ]
        }
       }
@@ -146,9 +104,6 @@
       {
        "hall": "",
        "days": {
-        "2026-12-06": [
-         "12:30"
-        ],
         "2026-12-08": [
          "17:00"
         ],
@@ -169,24 +124,6 @@
    "via": "more.com",
    "note": "Πρόγραμμα αναρτημένο έως 9/12.",
    "films": [
-    {
-     "gr": "11 Χρόνια Δίκης της Χρυσής Αυγής: Οι Άνθρωποί της",
-     "orig": "",
-     "imdb": null,
-     "imdb_id": null,
-     "tag": null,
-     "book": null,
-     "shows": [
-      {
-       "hall": "Αίθ. 1",
-       "days": {
-        "2026-12-06": [
-         "12:30"
-        ]
-       }
-      }
-     ]
-    },
     {
      "gr": "Club Kid",
      "orig": "Club Kid",
@@ -209,29 +146,8 @@
       {
        "hall": "Αίθ. 2",
        "days": {
-        "2026-12-06": [
-         "19:00"
-        ],
         "2026-12-07": [
          "21:15"
-        ]
-       }
-      }
-     ]
-    },
-    {
-     "gr": "Interstellar",
-     "orig": "Interstellar",
-     "imdb": 8.7,
-     "imdb_id": "tt0816692",
-     "tag": null,
-     "book": null,
-     "shows": [
-      {
-       "hall": "Αίθ. 1",
-       "days": {
-        "2026-12-06": [
-         "20:30"
         ]
        }
       }
@@ -274,24 +190,6 @@
      ]
     },
     {
-     "gr": "Primetime",
-     "orig": "Primetime",
-     "imdb": 6.8,
-     "imdb_id": "tt34206385",
-     "tag": null,
-     "book": null,
-     "shows": [
-      {
-       "hall": "Αίθ. 2",
-       "days": {
-        "2026-12-06": [
-         "21:30"
-        ]
-       }
-      }
-     ]
-    },
-    {
      "gr": "Rose",
      "orig": "Rose",
      "imdb": 7.5,
@@ -302,9 +200,6 @@
       {
        "hall": "Αίθ. 2",
        "days": {
-        "2026-12-06": [
-         "17:00"
-        ],
         "2026-12-07": [
          "19:30"
         ],
@@ -329,10 +224,6 @@
       {
        "hall": "Αίθ. 1",
        "days": {
-        "2026-12-06": [
-         "14:30",
-         "18:30"
-        ],
         "2026-12-07": [
          "18:30"
         ],
@@ -357,9 +248,6 @@
       {
        "hall": "Αίθ. 2",
        "days": {
-        "2026-12-06": [
-         "14:00"
-        ],
         "2026-12-08": [
          "21:15"
         ],
@@ -381,9 +269,6 @@
       {
        "hall": "Αίθ. 2",
        "days": {
-        "2026-12-06": [
-         "12:00"
-        ],
         "2026-12-08": [
          "17:45"
         ],
@@ -405,9 +290,6 @@
       {
        "hall": "Αίθ. 1",
        "days": {
-        "2026-12-06": [
-         "16:30"
-        ],
         "2026-12-08": [
          "17:45"
         ],
@@ -447,9 +329,6 @@
       {
        "hall": "",
        "days": {
-        "2026-12-06": [
-         "20:00"
-        ],
         "2026-12-08": [
          "20:00"
         ],
@@ -471,9 +350,6 @@
       {
        "hall": "",
        "days": {
-        "2026-12-06": [
-         "16:30"
-        ],
         "2026-12-07": [
          "16:30"
         ],
@@ -516,9 +392,6 @@
       {
        "hall": "",
        "days": {
-        "2026-12-06": [
-         "18:00"
-        ],
         "2026-12-07": [
          "18:00"
         ],
@@ -570,24 +443,6 @@
    "note": "Πρόγραμμα αναρτημένο έως 9/12.",
    "films": [
     {
-     "gr": "Minions & τέρατα",
-     "orig": "Minions & Monsters",
-     "imdb": 6.3,
-     "imdb_id": "tt32890033",
-     "tag": "μεταγλ.",
-     "book": "https://www.cineplexx.gr/film/minions-and-monsters",
-     "shows": [
-      {
-       "hall": "Αίθ. 5",
-       "days": {
-        "2026-12-06": [
-         "16:10"
-        ]
-       }
-      }
-     ]
-    },
-    {
      "gr": "The Hunger Games: Η Ανατολή του Θερισμου",
      "orig": "The Hunger Games: Sunrise on the Reaping",
      "imdb": 7.4,
@@ -598,10 +453,6 @@
       {
        "hall": "Αίθ. 1 IMAX",
        "days": {
-        "2026-12-06": [
-         "18:20",
-         "21:30"
-        ],
         "2026-12-07": [
          "18:20",
          "21:30"
@@ -619,9 +470,6 @@
       {
        "hall": "Αίθ. 7",
        "days": {
-        "2026-12-06": [
-         "20:45"
-        ],
         "2026-12-07": [
          "20:45"
         ],
@@ -646,9 +494,6 @@
       {
        "hall": "Αίθ. 4",
        "days": {
-        "2026-12-06": [
-         "21:10"
-        ],
         "2026-12-07": [
          "21:10"
         ],
@@ -674,10 +519,6 @@
       {
        "hall": "Αίθ. 6",
        "days": {
-        "2026-12-06": [
-         "15:50",
-         "17:40"
-        ],
         "2026-12-08": [
          "17:40"
         ]
@@ -686,10 +527,6 @@
       {
        "hall": "Αίθ. 7",
        "days": {
-        "2026-12-06": [
-         "16:50",
-         "18:40"
-        ],
         "2026-12-07": [
          "18:40"
         ],
@@ -714,10 +551,6 @@
       {
        "hall": "Αίθ. 6",
        "days": {
-        "2026-12-06": [
-         "19:30",
-         "21:50"
-        ],
         "2026-12-07": [
          "19:30",
          "21:50"
@@ -745,10 +578,6 @@
       {
        "hall": "Αίθ. 4",
        "days": {
-        "2026-12-06": [
-         "16:30",
-         "19:00"
-        ],
         "2026-12-07": [
          "19:00"
         ],
@@ -763,9 +592,6 @@
       {
        "hall": "Αίθ. 5",
        "days": {
-        "2026-12-06": [
-         "18:00"
-        ],
         "2026-12-07": [
          "18:00"
         ],
@@ -790,10 +616,6 @@
       {
        "hall": "Αίθ. 5",
        "days": {
-        "2026-12-06": [
-         "20:15",
-         "22:30"
-        ],
         "2026-12-07": [
          "20:15",
          "22:30"
@@ -831,9 +653,6 @@
       {
        "hall": "Αίθ. 1",
        "days": {
-        "2026-12-06": [
-         "20:30"
-        ],
         "2026-12-07": [
          "20:30"
         ],
@@ -848,10 +667,6 @@
       {
        "hall": "Αίθ. 4",
        "days": {
-        "2026-12-06": [
-         "18:30",
-         "21:50"
-        ],
         "2026-12-07": [
          "18:30",
          "21:50"
@@ -879,9 +694,6 @@
       {
        "hall": "Comfort 10",
        "days": {
-        "2026-12-06": [
-         "21:40"
-        ],
         "2026-12-07": [
          "21:40"
         ],
@@ -905,10 +717,6 @@
       {
        "hall": "Αίθ. 5",
        "days": {
-        "2026-12-06": [
-         "20:45",
-         "23:15"
-        ],
         "2026-12-07": [
          "22:40"
         ],
@@ -935,10 +743,6 @@
       {
        "hall": "Kids 9",
        "days": {
-        "2026-12-06": [
-         "15:50",
-         "20:30"
-        ],
         "2026-12-07": [
          "20:30"
         ],
@@ -953,10 +757,6 @@
       {
        "hall": "Αίθ. 3",
        "days": {
-        "2026-12-06": [
-         "15:30",
-         "17:40"
-        ],
         "2026-12-07": [
          "18:40"
         ],
@@ -971,10 +771,6 @@
       {
        "hall": "Αίθ. 5",
        "days": {
-        "2026-12-06": [
-         "16:30",
-         "18:40"
-        ],
         "2026-12-07": [
          "17:40"
         ],
@@ -989,9 +785,6 @@
       {
        "hall": "Αίθ. 7",
        "days": {
-        "2026-12-06": [
-         "20:15"
-        ],
         "2026-12-07": [
          "20:15"
         ],
@@ -1016,9 +809,6 @@
       {
        "hall": "Kids 9",
        "days": {
-        "2026-12-06": [
-         "22:40"
-        ],
         "2026-12-07": [
          "22:40"
         ],
@@ -1031,19 +821,8 @@
        }
       },
       {
-       "hall": "Αίθ. 1",
-       "days": {
-        "2026-12-06": [
-         "15:50"
-        ]
-       }
-      },
-      {
        "hall": "Αίθ. 2",
        "days": {
-        "2026-12-06": [
-         "14:45"
-        ],
         "2026-12-07": [
          "17:00"
         ],
@@ -1058,9 +837,6 @@
       {
        "hall": "Αίθ. 7",
        "days": {
-        "2026-12-06": [
-         "22:30"
-        ],
         "2026-12-07": [
          "22:30"
         ],
@@ -1085,10 +861,6 @@
       {
        "hall": "Αίθ. 2",
        "days": {
-        "2026-12-06": [
-         "19:15",
-         "22:00"
-        ],
         "2026-12-07": [
          "19:15",
          "22:00"
@@ -1116,9 +888,6 @@
       {
        "hall": "Αίθ. 1",
        "days": {
-        "2026-12-06": [
-         "18:00"
-        ],
         "2026-12-07": [
          "18:00"
         ],
@@ -1143,10 +912,6 @@
       {
        "hall": "Comfort 10",
        "days": {
-        "2026-12-06": [
-         "16:30",
-         "19:00"
-        ],
         "2026-12-07": [
          "19:00"
         ],
@@ -1161,11 +926,6 @@
       {
        "hall": "V-Max 6",
        "days": {
-        "2026-12-06": [
-         "15:20",
-         "18:15",
-         "21:10"
-        ],
         "2026-12-07": [
          "18:15",
          "21:10"
@@ -1183,10 +943,6 @@
       {
        "hall": "Αίθ. 3",
        "days": {
-        "2026-12-06": [
-         "19:45",
-         "22:20"
-        ],
         "2026-12-08": [
          "19:45",
          "22:20"
@@ -1210,9 +966,6 @@
       {
        "hall": "Kids 9",
        "days": {
-        "2026-12-06": [
-         "18:00"
-        ],
         "2026-12-07": [
          "18:00"
         ],
@@ -1225,28 +978,8 @@
        }
       },
       {
-       "hall": "Αίθ. 2",
-       "days": {
-        "2026-12-06": [
-         "16:50"
-        ]
-       }
-      },
-      {
-       "hall": "Αίθ. 4",
-       "days": {
-        "2026-12-06": [
-         "16:00"
-        ]
-       }
-      },
-      {
        "hall": "Αίθ. 7",
        "days": {
-        "2026-12-06": [
-         "15:00",
-         "17:50"
-        ],
         "2026-12-07": [
          "17:50"
         ],
@@ -1271,11 +1004,6 @@
       {
        "hall": "Αίθ. 8",
        "days": {
-        "2026-12-06": [
-         "16:15",
-         "19:00",
-         "21:30"
-        ],
         "2026-12-07": [
          "19:00",
          "21:30"
@@ -1313,9 +1041,6 @@
       {
        "hall": "Αίθ. 4",
        "days": {
-        "2026-12-06": [
-         "22:30"
-        ],
         "2026-12-07": [
          "22:30"
         ],
@@ -1337,23 +1062,6 @@
      "tag": "μεταγλ.",
      "book": "https://www.villagecinemas.gr/el/movie/asterix-to-vasileio-tis-nouvias-(metaglottismeno)?cinemaId=34",
      "shows": [
-      {
-       "hall": "Αίθ. 1",
-       "days": {
-        "2026-12-06": [
-         "15:00"
-        ]
-       }
-      },
-      {
-       "hall": "Αίθ. 2",
-       "days": {
-        "2026-12-06": [
-         "16:10",
-         "18:30"
-        ]
-       }
-      },
       {
        "hall": "Αίθ. 4",
        "days": {
@@ -1379,19 +1087,8 @@
      "book": "https://www.villagecinemas.gr/el/movie/ta-kalanta-tou-skroutz-ebenezer?cinemaId=34",
      "shows": [
       {
-       "hall": "Αίθ. 1",
-       "days": {
-        "2026-12-06": [
-         "17:00"
-        ]
-       }
-      },
-      {
        "hall": "Αίθ. 2",
        "days": {
-        "2026-12-06": [
-         "20:40"
-        ],
         "2026-12-07": [
          "18:10",
          "20:40"
@@ -1419,27 +1116,11 @@
       {
        "hall": "Αίθ. 3",
        "days": {
-        "2026-12-06": [
-         "16:30",
-         "18:50"
-        ],
-        "2026-12-07": [
-         "18:50"
-        ],
         "2026-12-08": [
          "18:50"
         ],
         "2026-12-09": [
          "18:50"
-        ]
-       }
-      },
-      {
-       "hall": "Αίθ. 4",
-       "days": {
-        "2026-12-06": [
-         "15:10",
-         "17:30"
         ]
        }
       }
@@ -1456,9 +1137,6 @@
       {
        "hall": "Αίθ. 4",
        "days": {
-        "2026-12-06": [
-         "20:00"
-        ],
         "2026-12-07": [
          "20:00"
         ],
@@ -1476,27 +1154,40 @@
   }
  ],
  "meta": {
-  "tt38077943": {
-   "poster": "/hq1LNAutuvC7a1jW1CBLxtKiLVr.jpg",
-   "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+  "tt37118301": {
+   "poster": "/7XH2vaVsishBS0GuCgO3bOXfCaB.jpg",
+   "overview": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life accelerates toward violence.",
    "genres": [
-    "Περιπέτεια",
-    "Κινούμενα Σχέδια",
-    "Οικογενειακή"
+    "Δράμα",
+    "Αστυνομική",
+    "Θρίλερ"
    ],
-   "director": "Jason Hand, Fawn Veerasunthorn",
-   "runtime": 103,
+   "director": "Andrei Zvyagintsev",
+   "runtime": 142,
    "year": 2026
   },
-  "tt10749760": {
-   "poster": "/rDObNbDBvYoUwexAUdfqpyMBZES.jpg",
-   "overview": "Στην Τυνησία του 2011, δύο γονείς πέφτουν θύματα τρομοκρατικής επίθεσης η οποία αφήνει βαριά τραυματισμένο το γιο τους. Τότε ξεκινούν έναν αγώνα ενάντια στο χρόνο για να σώσουν το παιδί αλλά και τη σχέση τους.",
+  "tt15799564": {
+   "poster": "/34cSXhoURySA1dRazohc36wJOjT.jpg",
+   "overview": "Λίγο πριν το πραξικόπημα της Χιλής το 1973, οι πράκτορες της CIA Chris και Lee αποστέλλονται από το Σαντιάγο στο Νησί του Πάσχα από τον προϊστάμενό τους, τον MJ. Ανάμεσα στα εμβληματικά αγάλματα του νησιού, και καθώς οι μακροχρόνιοι συνεργάτες παλεύουν με το σκοτεινό παρελθόν τους και τις τρέχουσες συνωμοσίες, ο νέος δεσμός του Chris με δύο επαναστάτριες φοιτήτριες απειλεί να ανατρέψει το ταξίδι όλων σε αυτόν τον απομακρυσμένο παράδεισο.",
    "genres": [
-    "Δράμα"
+    "Κωμωδία",
+    "Αστυνομική",
+    "Θρίλερ"
    ],
-   "director": "Mehdi M. Barsaoui",
-   "runtime": 96,
-   "year": 2020
+   "director": "Martin McDonagh",
+   "runtime": 117,
+   "year": 2026
+  },
+  "tt38773219": {
+   "poster": "/7KXcooHQVG6zfRYl2NxzwqQ6f1d.jpg",
+   "overview": "Χριστούγεννα στο βικτωριανό Λονδίνο. Ο Εμπενίζερ Σκρουτζ είναι ένας άκαρδος και φοβερά φιλάργυρος άνθρωπος χωρίς καμία αγάπη για τον συνάνθρωπο του. Αυτά τα Χριστούγεννα, όμως, θα συμβούν πράγματα πέρα από τη φαντασία που θα αλλάξουν για πάντα τη ζωή του.",
+   "genres": [
+    "Φαντασίας",
+    "Κωμωδία"
+   ],
+   "director": "Ti West",
+   "runtime": 115,
+   "year": 2026
   },
   "tt34966140": {
    "poster": "/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
@@ -1509,71 +1200,14 @@
    "runtime": 105,
    "year": 2026
   },
-  "tt32192760": {
-   "poster": "/zGT8WEHVzGBHAzV5sHJvyFjYgTR.jpg",
-   "overview": "The Obinata Fireworks Shop factory is getting prepared for an administrative action for confiscation tomorrow. It has been six years since Keitaro has been holed up in a closed-down factory creating fireworks by himself, chasing after an illusion of his father who vanished. It is a story about three young people who overcome the extreme weather conditions, disasters and environmental problems imposed on them and establish their own identities.",
+  "tt44766123": {
+   "poster": "/cPqZmC4dFQfNr7l7HUIyq8WvRNh.jpg",
+   "overview": "Σε μυστικές νυχτερινές συνομιλίες στις ταράτσες του Τελ Αβίβ, τα συστήματα πίσω από την οργανωμένη μαζική εξόντωση Παλαιστινίων αμάχων στη Γάζα από το Ισραήλ έρχονται στο φως από τις φωνές των ίδιων ανθρώπων που τα σχεδίασαν και χρησιμοποίησαν.",
    "genres": [
-    "Κινούμενα Σχέδια",
-    "Δράμα"
+    "Ντοκυμαντέρ"
    ],
-   "director": "Yoshitoshi Shinomiya",
-   "runtime": 75,
-   "year": 2026
-  },
-  "tt36415529": {
-   "poster": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-   "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
-   "genres": [
-    "Μουσική",
-    "Δράμα"
-   ],
-   "director": "Tony Gilroy",
-   "runtime": 127,
-   "year": 2026
-  },
-  "tt31450459": {
-   "poster": "/unA9qoOwQhLvNbnmTHQ7IQFHfqz.jpg",
-   "overview": "Ο πιο ισχυρός άνθρωπος στον κόσμο ξεκινά μια ξέφρενη αποστολή για να αποδείξει ότι είναι ο σωτήρας της ανθρωπότητας… πριν η καταστροφή που έχει προκαλέσει ο ίδιος καταστρέψει τα πάντα.",
-   "genres": [
-    "Κωμωδία",
-    "Δράμα",
-    "Επ. Φαντασίας"
-   ],
-   "director": "Alejandro G. Iñárritu",
-   "runtime": 129,
-   "year": 2026
-  },
-  "tt32432428": {
-   "poster": "/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
-   "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
-   "genres": [
-    "Δράση",
-    "Κωμωδία"
-   ],
-   "director": "Tommy Wirkola",
-   "runtime": 110,
-   "year": 2026
-  },
-  "tt38058097": {
-   "poster": "/57fN4IPCEPtbml1kD5riqpa4iQL.jpg",
-   "overview": "Ένας διοργανωτής πάρτι στη Νέα Υόρκη, που ζει στους ξέφρενους ρυθμούς της νυχτερινής διασκέδασης, βλέπει τη ζωή του να ανατρέπεται όταν εμφανίζεται ξαφνικά ο δεκάχρονος γιος του, την ύπαρξη του οποίου αγνοούσε.",
-   "genres": [
-    "Κωμωδία",
-    "Δράμα"
-   ],
-   "director": "Jordan Firstman",
-   "runtime": 122,
-   "year": 2026
-  },
-  "tt38773219": {
-   "poster": "/7KXcooHQVG6zfRYl2NxzwqQ6f1d.jpg",
-   "overview": "Χριστούγεννα στο βικτωριανό Λονδίνο. Ο Εμπενίζερ Σκρουτζ είναι ένας άκαρδος και φοβερά φιλάργυρος άνθρωπος χωρίς καμία αγάπη για τον συνάνθρωπο του. Αυτά τα Χριστούγεννα, όμως, θα συμβούν πράγματα πέρα από τη φαντασία που θα αλλάξουν για πάντα τη ζωή του.",
-   "genres": [
-    "Φαντασίας",
-    "Κωμωδία"
-   ],
-   "director": "Ti West",
-   "runtime": 115,
+   "director": "Yuval Abraham, Rachel Szor",
+   "runtime": 77,
    "year": 2026
   },
   "tt25399154": {
@@ -1588,86 +1222,37 @@
    "runtime": 94,
    "year": 2026
   },
-  "tt0816692": {
-   "poster": "/o0xb7oUWC8K516QdYISRg57fFJv.jpg",
-   "overview": "Σε ένα μέλλον όπου το περιβάλλον έχει καταστραφεί, και η τροφή γίνεται όλο και πιο σπάνιο αγαθό, ένα ταξίδι πέρα από το γαλαξία είναι το μόνο που μπορεί να προσφέρει ελπίδα στην ανθρωπότητα. Μια ομάδας εξερευνητών αναλαμβάνει την πιο σημαντική και ηρωική αποστολή στην ανθρώπινη ιστορία: να ταξιδέψουν, μέσω μιας πύλης στο χρόνο, πέρα από τους φυσικούς περιορισμούς, για να ανακαλύψουν αν η ανθρωπότητα έχει μέλλον ανάμεσα στα αστέρια.",
-   "genres": [
-    "Περιπέτεια",
-    "Δράμα",
-    "Επ. Φαντασίας"
-   ],
-   "director": "Christopher Nolan",
-   "runtime": 169,
-   "year": 2014
-  },
-  "tt32890033": {
-   "poster": "/zyVkAF2ndPODAUGcaBKx5zBjZ1B.jpg",
-   "overview": "Αυτή είναι η ξέφρενη, γελοία και απολύτως αληθινή ιστορία για το πώς τα Minions κατέκτησαν το Χόλιγουντ, έγιναν αστέρες του κινηματογράφου, έχασαν τα πάντα, εξαπέλυσαν τέρατα στον κόσμο και μετά ενώθηκαν για να προσπαθήσουν να σώσουν τον πλανήτη από το χάος που τα ίδια μόλις είχαν δημιουργήσει.",
-   "genres": [
-    "Περιπέτεια",
-    "Κινούμενα Σχέδια",
-    "Κωμωδία"
-   ],
-   "director": "Pierre Coffin",
-   "runtime": 90,
-   "year": 2026
-  },
-  "tt37118301": {
-   "poster": "/7XH2vaVsishBS0GuCgO3bOXfCaB.jpg",
-   "overview": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life accelerates toward violence.",
-   "genres": [
-    "Δράμα",
-    "Αστυνομική",
-    "Θρίλερ"
-   ],
-   "director": "Andrei Zvyagintsev",
-   "runtime": 142,
-   "year": 2026
-  },
-  "tt0066993": {
-   "poster": "/xkswRioYleyAyimHHSUUwmZlVYm.jpg",
-   "overview": "Στη Λουντέν της Γαλλίας του 1634, ο χαρισματικός πατέρας Ουρμπέν Γκραντιέ γίνεται στόχος των κατηγοριών της σεξουαλικά καταπιεσμένης καλόγριας Ζαν για μαγεία, τις οποίες ο διεφθαρμένος Καρδινάλιος Ρισελιέ μαζι με άλλους αξιωματούχους της εκκλησίας και του κράτους είναι πολύ πρόθυμοι να εκμεταλλευτούν.",
-   "genres": [
-    "Δράμα",
-    "Ιστορική",
-    "Τρόμου"
-   ],
-   "director": "Ken Russell",
-   "runtime": 111,
-   "year": 1971
-  },
-  "tt34206385": {
-   "poster": "/AoDjR69mUfaRhA9DHYtphf8FM68.jpg",
-   "overview": "Το 2006, ο παρουσιαστής της εκπομπής To Catch a Predator, Chris Hansen, ετοιμάζεται να γράψει τηλεοπτική ιστορία. Στο απόγειο της επιτυχίας της εκπομπής, ο Hansen βρίσκεται μπροστά σε μια μεγάλη ευκαιρία: ένα prime-time slot για τις ζωντανές επιχειρήσεις παγίδευσης υπόπτων για σεξουαλικά εγκλήματα κατά ανηλίκων. Αυτό που ξεκινά ως ερευνητική δημοσιογραφία, μετατρέπεται σταδιακά σε ένα τηλεοπτικό θέαμα δημόσιας διαπόμπευσης, φτιαγμένο για επανάληψη, νούμερα τηλεθέασης και κατανάλωση. Καθώς οι επιχειρήσεις κλιμακώνονται και η μυθολογία της εκπομπής μεγαλώνει, τα όρια ανάμεσα στον δημοσιογράφο και τον performer, την αλήθεια και τη σκηνοθετημένη πραγματικότητα, αρχίζουν να διαλύονται. Όταν μια…",
-   "genres": [
-    "Θρίλερ",
-    "Δράμα",
-    "Αστυνομική"
-   ],
-   "director": "Lance Oppenheim",
-   "runtime": 110,
-   "year": 2026
-  },
-  "tt44766123": {
-   "poster": "/cPqZmC4dFQfNr7l7HUIyq8WvRNh.jpg",
-   "overview": "Σε μυστικές νυχτερινές συνομιλίες στις ταράτσες του Τελ Αβίβ, τα συστήματα πίσω από την οργανωμένη μαζική εξόντωση Παλαιστινίων αμάχων στη Γάζα από το Ισραήλ έρχονται στο φως από τις φωνές των ίδιων ανθρώπων που τα σχεδίασαν και χρησιμοποίησαν.",
+  "tt45368240": {
+   "poster": "/pWiGAYVAf9iwfrfS9BonOZBL9We.jpg",
+   "overview": "Τριάντα τέσσερις ημέρες πριν οδηγηθεί στη φυλακή, η διαβόητη ιδρύτρια της Theranos, Ελίζαμπεθ Χολμς, προσκαλεί ένα δύσπιστο κινηματογραφικό συνεργείο να καταγράψει κάθε της κίνηση. Αυτό που ξεκινά ως ένα προσωπικό, οικείο πορτρέτο εξελίσσεται σε ένα συναρπαστικό, ανατρεπτικό ταξίδι τριών ετών.",
    "genres": [
     "Ντοκυμαντέρ"
    ],
-   "director": "Yuval Abraham, Rachel Szor",
-   "runtime": 77,
+   "director": "Nathan Fielder, Lance Oppenheim",
+   "runtime": 175,
    "year": 2026
   },
-  "tt32243339": {
-   "poster": "/p6PFYB8TSFrVcF2eFTIt39cL4eK.jpg",
-   "overview": "The irreductible Gauls are turned into harmless children after a rare youth elixir accidentally ends up into the magic potion. To find the antidote and save the village from the Romans attack, Asterix and Obelix embark on a crazy journey to the far away Kingdom of Nubia.",
+  "tt38077943": {
+   "poster": "/hq1LNAutuvC7a1jW1CBLxtKiLVr.jpg",
+   "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
    "genres": [
-    "Κινούμενα Σχέδια",
     "Περιπέτεια",
+    "Κινούμενα Σχέδια",
+    "Οικογενειακή"
+   ],
+   "director": "Jason Hand, Fawn Veerasunthorn",
+   "runtime": 103,
+   "year": 2026
+  },
+  "tt32432428": {
+   "poster": "/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
+   "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+   "genres": [
+    "Δράση",
     "Κωμωδία"
    ],
-   "director": "Alexandre Heboyan",
-   "runtime": 86,
+   "director": "Tommy Wirkola",
+   "runtime": 110,
    "year": 2026
   },
   "tt49158617": {
@@ -1678,6 +1263,27 @@
    ],
    "director": "Kostas Haralambous",
    "runtime": 120,
+   "year": 2026
+  },
+  "tt10749760": {
+   "poster": "/rDObNbDBvYoUwexAUdfqpyMBZES.jpg",
+   "overview": "Στην Τυνησία του 2011, δύο γονείς πέφτουν θύματα τρομοκρατικής επίθεσης η οποία αφήνει βαριά τραυματισμένο το γιο τους. Τότε ξεκινούν έναν αγώνα ενάντια στο χρόνο για να σώσουν το παιδί αλλά και τη σχέση τους.",
+   "genres": [
+    "Δράμα"
+   ],
+   "director": "Mehdi M. Barsaoui",
+   "runtime": 96,
+   "year": 2020
+  },
+  "tt32192760": {
+   "poster": "/zGT8WEHVzGBHAzV5sHJvyFjYgTR.jpg",
+   "overview": "The Obinata Fireworks Shop factory is getting prepared for an administrative action for confiscation tomorrow. It has been six years since Keitaro has been holed up in a closed-down factory creating fireworks by himself, chasing after an illusion of his father who vanished. It is a story about three young people who overcome the extreme weather conditions, disasters and environmental problems imposed on them and establish their own identities.",
+   "genres": [
+    "Κινούμενα Σχέδια",
+    "Δράμα"
+   ],
+   "director": "Yoshitoshi Shinomiya",
+   "runtime": 75,
    "year": 2026
   },
   "tt32558705": {
@@ -1692,26 +1298,38 @@
    "runtime": 159,
    "year": 2026
   },
-  "tt45368240": {
-   "poster": "/pWiGAYVAf9iwfrfS9BonOZBL9We.jpg",
-   "overview": "Τριάντα τέσσερις ημέρες πριν οδηγηθεί στη φυλακή, η διαβόητη ιδρύτρια της Theranos, Ελίζαμπεθ Χολμς, προσκαλεί ένα δύσπιστο κινηματογραφικό συνεργείο να καταγράψει κάθε της κίνηση. Αυτό που ξεκινά ως ένα προσωπικό, οικείο πορτρέτο εξελίσσεται σε ένα συναρπαστικό, ανατρεπτικό ταξίδι τριών ετών.",
-   "genres": [
-    "Ντοκυμαντέρ"
-   ],
-   "director": "Nathan Fielder, Lance Oppenheim",
-   "runtime": 175,
-   "year": 2026
-  },
-  "tt15799564": {
-   "poster": "/34cSXhoURySA1dRazohc36wJOjT.jpg",
-   "overview": "Λίγο πριν το πραξικόπημα της Χιλής το 1973, οι πράκτορες της CIA Chris και Lee αποστέλλονται από το Σαντιάγο στο Νησί του Πάσχα από τον προϊστάμενό τους, τον MJ. Ανάμεσα στα εμβληματικά αγάλματα του νησιού, και καθώς οι μακροχρόνιοι συνεργάτες παλεύουν με το σκοτεινό παρελθόν τους και τις τρέχουσες συνωμοσίες, ο νέος δεσμός του Chris με δύο επαναστάτριες φοιτήτριες απειλεί να ανατρέψει το ταξίδι όλων σε αυτόν τον απομακρυσμένο παράδεισο.",
+  "tt38058097": {
+   "poster": "/57fN4IPCEPtbml1kD5riqpa4iQL.jpg",
+   "overview": "Ένας διοργανωτής πάρτι στη Νέα Υόρκη, που ζει στους ξέφρενους ρυθμούς της νυχτερινής διασκέδασης, βλέπει τη ζωή του να ανατρέπεται όταν εμφανίζεται ξαφνικά ο δεκάχρονος γιος του, την ύπαρξη του οποίου αγνοούσε.",
    "genres": [
     "Κωμωδία",
-    "Αστυνομική",
-    "Θρίλερ"
+    "Δράμα"
    ],
-   "director": "Martin McDonagh",
-   "runtime": 117,
+   "director": "Jordan Firstman",
+   "runtime": 122,
+   "year": 2026
+  },
+  "tt32243339": {
+   "poster": "/p6PFYB8TSFrVcF2eFTIt39cL4eK.jpg",
+   "overview": "The irreductible Gauls are turned into harmless children after a rare youth elixir accidentally ends up into the magic potion. To find the antidote and save the village from the Romans attack, Asterix and Obelix embark on a crazy journey to the far away Kingdom of Nubia.",
+   "genres": [
+    "Κινούμενα Σχέδια",
+    "Περιπέτεια",
+    "Κωμωδία"
+   ],
+   "director": "Alexandre Heboyan",
+   "runtime": 86,
+   "year": 2026
+  },
+  "tt36415529": {
+   "poster": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+   "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+   "genres": [
+    "Μουσική",
+    "Δράμα"
+   ],
+   "director": "Tony Gilroy",
+   "runtime": 127,
    "year": 2026
   }
  }
