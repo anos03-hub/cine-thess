@@ -1,5 +1,5 @@
 {
- "updated": "08/12 07:30",
+ "updated": "08/12 14:30",
  "days": [
   "2026-12-08",
   "2026-12-09",
@@ -234,7 +234,7 @@
    "area": "Βασ. Όλγας 150",
    "tickets": "https://cometogether.live/el/organizers/kinimatografos-kolossaion",
    "via": "cometogether.live",
-   "note": "Πρόγραμμα αναρτημένο έως 9/12.",
+   "note": "Οι πηγές δεν απάντησαν σήμερα· εμφανίζεται το πρόγραμμα της τελευταίας επιτυχημένης ενημέρωσης (08/12 07:30).",
    "films": [
     {
      "gr": "Wild Horse Nine",
@@ -828,7 +828,7 @@
    "area": "Τομπάζη 15",
    "tickets": "https://www.villagecinemas.gr/el/kinimatografoi/village-makedonia-mall/",
    "via": "villagecinemas.gr",
-   "note": "Πρόγραμμα αναρτημένο έως 9/12.",
+   "note": null,
    "films": [
     {
      "gr": "Άγρια νύχτα 2",
@@ -860,12 +860,32 @@
      "book": "https://www.villagecinemas.gr/el/movie/asterix-to-vasileio-tis-nouvias-(metaglottismeno)?cinemaId=34",
      "shows": [
       {
+       "hall": "Αίθ. 1",
+       "days": {
+        "2026-12-12": [
+         "17:10"
+        ],
+        "2026-12-13": [
+         "17:10"
+        ]
+       }
+      },
+      {
        "hall": "Αίθ. 4",
        "days": {
         "2026-12-08": [
          "18:00"
         ],
         "2026-12-09": [
+         "18:00"
+        ],
+        "2026-12-10": [
+         "18:00"
+        ],
+        "2026-12-11": [
+         "18:00"
+        ],
+        "2026-12-14": [
          "18:00"
         ]
        }
@@ -890,6 +910,26 @@
         "2026-12-09": [
          "18:10",
          "20:40"
+        ],
+        "2026-12-10": [
+         "18:10",
+         "20:40"
+        ],
+        "2026-12-11": [
+         "18:10",
+         "20:40"
+        ],
+        "2026-12-12": [
+         "18:10",
+         "20:40"
+        ],
+        "2026-12-13": [
+         "18:10",
+         "20:40"
+        ],
+        "2026-12-14": [
+         "18:10",
+         "20:40"
         ]
        }
       }
@@ -911,6 +951,17 @@
         ],
         "2026-12-09": [
          "18:50"
+        ]
+       }
+      },
+      {
+       "hall": "Αίθ. 4",
+       "days": {
+        "2026-12-12": [
+         "17:30"
+        ],
+        "2026-12-13": [
+         "17:30"
         ]
        }
       }
@@ -941,60 +992,15 @@
   }
  ],
  "meta": {
-  "tt32558705": {
-   "poster": "/dquCRLK82My9p4jQfkNtee2AlQy.jpg",
-   "overview": "24 χρόνια πριν από τα γνωστά γεγονότα, ο 16χρονος Χέιμιτς από την Περιοχή 12 ξεκινάει το πρωί του Θερισμού για τους 50ούς Αγώνες Πείνας. Πρόκειται για τη δεύτερη Ειδική Διοργάνωση και τους μεγαλύτερους Αγώνες μέχρι εκείνη τη στιγμή, με διπλάσιο αριθμό φόρων. Μέσα στην Αρένα, ο Χέιμιτς σχηματίζει μια απρόσμενη συμμαχία με τη Μέισιλι, επίσης φόρο από την Περιοχή 12, και ενώνει τις δυνάμεις του με μια ομάδα αποφασισμένη να αμφισβητήσει την εξουσία της Κάπιτολ και του προέδρου Σνόου. Καθώς η μάχη για την επιβίωση κορυφώνεται, ο Χέιμιτς ρισκάρει τα πάντα για να υπονομεύσει τους Αγώνες εκ των έσω, ανάβοντας τη σπίθα μιας επανάστασης που θα αλλάξει για πάντα την Πάνεμ.",
-   "genres": [
-    "Επ. Φαντασίας",
-    "Δράση",
-    "Περιπέτεια"
-   ],
-   "director": "Francis Lawrence",
-   "runtime": 159,
-   "year": 2026
-  },
-  "tt49158617": {
-   "poster": "/2SDUsW6H47ctXQq4OaJyFgYBGTY.jpg",
-   "overview": "Πέντε φίλοι, πρώην συνάδελφοι, οι οποίοι έχουν απολυθεί από μια μεγάλη διαφημιστική εταιρία, αποφασίζουν να παίξουν ένα δελτίο τζόκερ. Το δελτίο κερδίζει τον πρώτο λαχνό. Ό,τι θα επακολουθήσει θα δοκιμάσει τις σχέσεις και τους δεσμούς τους, θα ξεσκεπάσει τα μυστικά και τα ψέματά του καθενός, θα δημιουργήσει συμμαχίες και προδοσίες και θα αλλάξει για πάντα τις ισορροπίες τους.",
+  "tt10749760": {
+   "poster": "/rDObNbDBvYoUwexAUdfqpyMBZES.jpg",
+   "overview": "Στην Τυνησία του 2011, δύο γονείς πέφτουν θύματα τρομοκρατικής επίθεσης η οποία αφήνει βαριά τραυματισμένο το γιο τους. Τότε ξεκινούν έναν αγώνα ενάντια στο χρόνο για να σώσουν το παιδί αλλά και τη σχέση τους.",
    "genres": [
     "Δράμα"
    ],
-   "director": "Kostas Haralambous",
-   "runtime": 120,
-   "year": 2026
-  },
-  "tt32432428": {
-   "poster": "/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
-   "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
-   "genres": [
-    "Δράση",
-    "Κωμωδία"
-   ],
-   "director": "Tommy Wirkola",
-   "runtime": 110,
-   "year": 2026
-  },
-  "tt32192760": {
-   "poster": "/zGT8WEHVzGBHAzV5sHJvyFjYgTR.jpg",
-   "overview": "The Obinata Fireworks Shop factory is getting prepared for an administrative action for confiscation tomorrow. It has been six years since Keitaro has been holed up in a closed-down factory creating fireworks by himself, chasing after an illusion of his father who vanished. It is a story about three young people who overcome the extreme weather conditions, disasters and environmental problems imposed on them and establish their own identities.",
-   "genres": [
-    "Κινούμενα Σχέδια",
-    "Δράμα"
-   ],
-   "director": "Yoshitoshi Shinomiya",
-   "runtime": 75,
-   "year": 2026
-  },
-  "tt38058097": {
-   "poster": "/57fN4IPCEPtbml1kD5riqpa4iQL.jpg",
-   "overview": "Ένας διοργανωτής πάρτι στη Νέα Υόρκη, που ζει στους ξέφρενους ρυθμούς της νυχτερινής διασκέδασης, βλέπει τη ζωή του να ανατρέπεται όταν εμφανίζεται ξαφνικά ο δεκάχρονος γιος του, την ύπαρξη του οποίου αγνοούσε.",
-   "genres": [
-    "Κωμωδία",
-    "Δράμα"
-   ],
-   "director": "Jordan Firstman",
-   "runtime": 122,
-   "year": 2026
+   "director": "Mehdi M. Barsaoui",
+   "runtime": 96,
+   "year": 2020
   },
   "tt32243339": {
    "poster": "/p6PFYB8TSFrVcF2eFTIt39cL4eK.jpg",
@@ -1006,18 +1012,6 @@
    ],
    "director": "Alexandre Heboyan",
    "runtime": 86,
-   "year": 2026
-  },
-  "tt15799564": {
-   "poster": "/34cSXhoURySA1dRazohc36wJOjT.jpg",
-   "overview": "Λίγο πριν το πραξικόπημα της Χιλής το 1973, οι πράκτορες της CIA Chris και Lee αποστέλλονται από το Σαντιάγο στο Νησί του Πάσχα από τον προϊστάμενό τους, τον MJ. Ανάμεσα στα εμβληματικά αγάλματα του νησιού, και καθώς οι μακροχρόνιοι συνεργάτες παλεύουν με το σκοτεινό παρελθόν τους και τις τρέχουσες συνωμοσίες, ο νέος δεσμός του Chris με δύο επαναστάτριες φοιτήτριες απειλεί να ανατρέψει το ταξίδι όλων σε αυτόν τον απομακρυσμένο παράδεισο.",
-   "genres": [
-    "Κωμωδία",
-    "Αστυνομική",
-    "Θρίλερ"
-   ],
-   "director": "Martin McDonagh",
-   "runtime": 117,
    "year": 2026
   },
   "tt25399154": {
@@ -1044,46 +1038,15 @@
    "runtime": 142,
    "year": 2026
   },
-  "tt34966140": {
-   "poster": "/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
-   "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+  "tt36415529": {
+   "poster": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+   "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
    "genres": [
-    "Κωμωδία",
-    "Ρομαντική"
-   ],
-   "director": "John Hamburg",
-   "runtime": 105,
-   "year": 2026
-  },
-  "tt10749760": {
-   "poster": "/rDObNbDBvYoUwexAUdfqpyMBZES.jpg",
-   "overview": "Στην Τυνησία του 2011, δύο γονείς πέφτουν θύματα τρομοκρατικής επίθεσης η οποία αφήνει βαριά τραυματισμένο το γιο τους. Τότε ξεκινούν έναν αγώνα ενάντια στο χρόνο για να σώσουν το παιδί αλλά και τη σχέση τους.",
-   "genres": [
+    "Μουσική",
     "Δράμα"
    ],
-   "director": "Mehdi M. Barsaoui",
-   "runtime": 96,
-   "year": 2020
-  },
-  "tt38773219": {
-   "poster": "/7KXcooHQVG6zfRYl2NxzwqQ6f1d.jpg",
-   "overview": "Χριστούγεννα στο βικτωριανό Λονδίνο. Ο Εμπενίζερ Σκρουτζ είναι ένας άκαρδος και φοβερά φιλάργυρος άνθρωπος χωρίς καμία αγάπη για τον συνάνθρωπο του. Αυτά τα Χριστούγεννα, όμως, θα συμβούν πράγματα πέρα από τη φαντασία που θα αλλάξουν για πάντα τη ζωή του.",
-   "genres": [
-    "Φαντασίας",
-    "Κωμωδία"
-   ],
-   "director": "Ti West",
-   "runtime": 115,
-   "year": 2026
-  },
-  "tt45368240": {
-   "poster": "/pWiGAYVAf9iwfrfS9BonOZBL9We.jpg",
-   "overview": "Τριάντα τέσσερις ημέρες πριν οδηγηθεί στη φυλακή, η διαβόητη ιδρύτρια της Theranos, Ελίζαμπεθ Χολμς, προσκαλεί ένα δύσπιστο κινηματογραφικό συνεργείο να καταγράψει κάθε της κίνηση. Αυτό που ξεκινά ως ένα προσωπικό, οικείο πορτρέτο εξελίσσεται σε ένα συναρπαστικό, ανατρεπτικό ταξίδι τριών ετών.",
-   "genres": [
-    "Ντοκυμαντέρ"
-   ],
-   "director": "Nathan Fielder, Lance Oppenheim",
-   "runtime": 175,
+   "director": "Tony Gilroy",
+   "runtime": 127,
    "year": 2026
   },
   "tt38077943": {
@@ -1098,15 +1061,103 @@
    "runtime": 103,
    "year": 2026
   },
-  "tt36415529": {
-   "poster": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-   "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+  "tt34966140": {
+   "poster": "/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
+   "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
    "genres": [
-    "Μουσική",
+    "Κωμωδία",
+    "Ρομαντική"
+   ],
+   "director": "John Hamburg",
+   "runtime": 105,
+   "year": 2026
+  },
+  "tt32432428": {
+   "poster": "/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
+   "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+   "genres": [
+    "Δράση",
+    "Κωμωδία"
+   ],
+   "director": "Tommy Wirkola",
+   "runtime": 110,
+   "year": 2026
+  },
+  "tt38058097": {
+   "poster": "/57fN4IPCEPtbml1kD5riqpa4iQL.jpg",
+   "overview": "Ένας διοργανωτής πάρτι στη Νέα Υόρκη, που ζει στους ξέφρενους ρυθμούς της νυχτερινής διασκέδασης, βλέπει τη ζωή του να ανατρέπεται όταν εμφανίζεται ξαφνικά ο δεκάχρονος γιος του, την ύπαρξη του οποίου αγνοούσε.",
+   "genres": [
+    "Κωμωδία",
     "Δράμα"
    ],
-   "director": "Tony Gilroy",
-   "runtime": 127,
+   "director": "Jordan Firstman",
+   "runtime": 122,
+   "year": 2026
+  },
+  "tt49158617": {
+   "poster": "/2SDUsW6H47ctXQq4OaJyFgYBGTY.jpg",
+   "overview": "Πέντε φίλοι, πρώην συνάδελφοι, οι οποίοι έχουν απολυθεί από μια μεγάλη διαφημιστική εταιρία, αποφασίζουν να παίξουν ένα δελτίο τζόκερ. Το δελτίο κερδίζει τον πρώτο λαχνό. Ό,τι θα επακολουθήσει θα δοκιμάσει τις σχέσεις και τους δεσμούς τους, θα ξεσκεπάσει τα μυστικά και τα ψέματά του καθενός, θα δημιουργήσει συμμαχίες και προδοσίες και θα αλλάξει για πάντα τις ισορροπίες τους.",
+   "genres": [
+    "Δράμα"
+   ],
+   "director": "Kostas Haralambous",
+   "runtime": 120,
+   "year": 2026
+  },
+  "tt45368240": {
+   "poster": "/pWiGAYVAf9iwfrfS9BonOZBL9We.jpg",
+   "overview": "Τριάντα τέσσερις ημέρες πριν οδηγηθεί στη φυλακή, η διαβόητη ιδρύτρια της Theranos, Ελίζαμπεθ Χολμς, προσκαλεί ένα δύσπιστο κινηματογραφικό συνεργείο να καταγράψει κάθε της κίνηση. Αυτό που ξεκινά ως ένα προσωπικό, οικείο πορτρέτο εξελίσσεται σε ένα συναρπαστικό, ανατρεπτικό ταξίδι τριών ετών.",
+   "genres": [
+    "Ντοκυμαντέρ"
+   ],
+   "director": "Nathan Fielder, Lance Oppenheim",
+   "runtime": 175,
+   "year": 2026
+  },
+  "tt32192760": {
+   "poster": "/zGT8WEHVzGBHAzV5sHJvyFjYgTR.jpg",
+   "overview": "The Obinata Fireworks Shop factory is getting prepared for an administrative action for confiscation tomorrow. It has been six years since Keitaro has been holed up in a closed-down factory creating fireworks by himself, chasing after an illusion of his father who vanished. It is a story about three young people who overcome the extreme weather conditions, disasters and environmental problems imposed on them and establish their own identities.",
+   "genres": [
+    "Κινούμενα Σχέδια",
+    "Δράμα"
+   ],
+   "director": "Yoshitoshi Shinomiya",
+   "runtime": 75,
+   "year": 2026
+  },
+  "tt32558705": {
+   "poster": "/dquCRLK82My9p4jQfkNtee2AlQy.jpg",
+   "overview": "24 χρόνια πριν από τα γνωστά γεγονότα, ο 16χρονος Χέιμιτς από την Περιοχή 12 ξεκινάει το πρωί του Θερισμού για τους 50ούς Αγώνες Πείνας. Πρόκειται για τη δεύτερη Ειδική Διοργάνωση και τους μεγαλύτερους Αγώνες μέχρι εκείνη τη στιγμή, με διπλάσιο αριθμό φόρων. Μέσα στην Αρένα, ο Χέιμιτς σχηματίζει μια απρόσμενη συμμαχία με τη Μέισιλι, επίσης φόρο από την Περιοχή 12, και ενώνει τις δυνάμεις του με μια ομάδα αποφασισμένη να αμφισβητήσει την εξουσία της Κάπιτολ και του προέδρου Σνόου. Καθώς η μάχη για την επιβίωση κορυφώνεται, ο Χέιμιτς ρισκάρει τα πάντα για να υπονομεύσει τους Αγώνες εκ των έσω, ανάβοντας τη σπίθα μιας επανάστασης που θα αλλάξει για πάντα την Πάνεμ.",
+   "genres": [
+    "Επ. Φαντασίας",
+    "Δράση",
+    "Περιπέτεια"
+   ],
+   "director": "Francis Lawrence",
+   "runtime": 159,
+   "year": 2026
+  },
+  "tt15799564": {
+   "poster": "/34cSXhoURySA1dRazohc36wJOjT.jpg",
+   "overview": "Λίγο πριν το πραξικόπημα της Χιλής το 1973, οι πράκτορες της CIA Chris και Lee αποστέλλονται από το Σαντιάγο στο Νησί του Πάσχα από τον προϊστάμενό τους, τον MJ. Ανάμεσα στα εμβληματικά αγάλματα του νησιού, και καθώς οι μακροχρόνιοι συνεργάτες παλεύουν με το σκοτεινό παρελθόν τους και τις τρέχουσες συνωμοσίες, ο νέος δεσμός του Chris με δύο επαναστάτριες φοιτήτριες απειλεί να ανατρέψει το ταξίδι όλων σε αυτόν τον απομακρυσμένο παράδεισο.",
+   "genres": [
+    "Κωμωδία",
+    "Αστυνομική",
+    "Θρίλερ"
+   ],
+   "director": "Martin McDonagh",
+   "runtime": 117,
+   "year": 2026
+  },
+  "tt38773219": {
+   "poster": "/7KXcooHQVG6zfRYl2NxzwqQ6f1d.jpg",
+   "overview": "Χριστούγεννα στο βικτωριανό Λονδίνο. Ο Εμπενίζερ Σκρουτζ είναι ένας άκαρδος και φοβερά φιλάργυρος άνθρωπος χωρίς καμία αγάπη για τον συνάνθρωπο του. Αυτά τα Χριστούγεννα, όμως, θα συμβούν πράγματα πέρα από τη φαντασία που θα αλλάξουν για πάντα τη ζωή του.",
+   "genres": [
+    "Φαντασίας",
+    "Κωμωδία"
+   ],
+   "director": "Ti West",
+   "runtime": 115,
    "year": 2026
   }
  }
