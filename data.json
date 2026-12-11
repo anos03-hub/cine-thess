@@ -1,5 +1,5 @@
 {
- "updated": "11/12 07:30",
+ "updated": "11/12 14:30",
  "days": [
   "2026-12-11",
   "2026-12-12",
@@ -405,7 +405,7 @@
     {
      "gr": "Έτος Μηδέν: H Γέννηση του Χριστού",
      "orig": "ZERO A.D.: The Birth of Christ",
-     "imdb": 6.0,
+     "imdb": 5.9,
      "imdb_id": "tt34491649",
      "tag": null,
      "book": "https://www.cineplexx.gr/film/zero-ad-the-birth-of-christ",
@@ -533,7 +533,7 @@
     {
      "gr": "Το σόι της συμφοράς",
      "orig": "Focker-in-Law",
-     "imdb": 6.4,
+     "imdb": 6.3,
      "imdb_id": "tt34966140",
      "tag": null,
      "book": "https://www.cineplexx.gr/film/focker-in-law",
@@ -961,7 +961,7 @@
     {
      "gr": "Έτος Μηδέν: H Γέννηση του Χριστού",
      "orig": "Zero A.D.: The Birth of Christ",
-     "imdb": 6.0,
+     "imdb": 5.9,
      "imdb_id": "tt34491649",
      "tag": null,
      "book": "https://www.villagecinemas.gr/el/movie/etos-miden-i-gennisi-tou-christou-zero-ad-the-birth-of-christ?cinemaId=22",
@@ -999,7 +999,7 @@
     {
      "gr": "Στα Όρια της Επιβίωσης",
      "orig": "Above the Below",
-     "imdb": 4.6,
+     "imdb": 4.5,
      "imdb_id": "tt29634374",
      "tag": null,
      "book": "https://www.villagecinemas.gr/el/movie/sta-oria-tis-epiviosis-above-the-below?cinemaId=22",
@@ -1367,7 +1367,7 @@
     {
      "gr": "Το σόι της συμφοράς",
      "orig": "Focker-in-Law",
-     "imdb": 6.4,
+     "imdb": 6.3,
      "imdb_id": "tt34966140",
      "tag": null,
      "book": "https://www.villagecinemas.gr/el/movie/to-soi-tis-symforas-focker-in-law?cinemaId=22",
@@ -1647,7 +1647,7 @@
     {
      "gr": "Στα Όρια της Επιβίωσης",
      "orig": "Above the Below",
-     "imdb": 4.6,
+     "imdb": 4.5,
      "imdb_id": "tt29634374",
      "tag": null,
      "book": "https://www.villagecinemas.gr/el/movie/sta-oria-tis-epiviosis-above-the-below?cinemaId=34",
@@ -1788,6 +1788,50 @@
   }
  ],
  "meta": {
+  "tt35135723": {
+   "poster": "/daUeNwYAc9SRRLiC6bFeoOWV3MU.jpg",
+   "overview": "In this magical, funny twist on Cinderella, a woodcutter transformed into a chipmunk, a nut-granting tree, and true love help her escape a forced royal wedding.",
+   "genres": [
+    "Κινούμενα Σχέδια",
+    "Φαντασίας"
+   ],
+   "director": "Vitaly Shafirov",
+   "runtime": 82,
+   "year": 2026
+  },
+  "tt38773219": {
+   "poster": "/7KXcooHQVG6zfRYl2NxzwqQ6f1d.jpg",
+   "overview": "Χριστούγεννα στο βικτωριανό Λονδίνο. Ο Εμπενίζερ Σκρουτζ είναι ένας άκαρδος και φοβερά φιλάργυρος άνθρωπος χωρίς καμία αγάπη για τον συνάνθρωπο του. Αυτά τα Χριστούγεννα, όμως, θα συμβούν πράγματα πέρα από τη φαντασία που θα αλλάξουν για πάντα τη ζωή του.",
+   "genres": [
+    "Φαντασίας",
+    "Κωμωδία"
+   ],
+   "director": "Ti West",
+   "runtime": 115,
+   "year": 2026
+  },
+  "tt34966140": {
+   "poster": "/qaptfPOoUopjLz07bjcK536mND0.jpg",
+   "overview": "Ο Χένρι, γιος του Γκρεγκ και της Παμ Φόκερ, στοχεύει να παντρευτεί την Ολίβια, μια ισχυρογνώμων πρώην διαπραγματεύτρια ομήρων που φαίνεται να είναι εντελώς αταίριαστη με τον Γκρεγκ. Προς έκπληξη του Γκρεγκ, ο πεθερός του Τζακ Μπερνς συμπαθεί την Ολίβια, και η άνευ προηγουμένου άνοδός της στον Κύκλο Εμπιστοσύνης του προκαλεί χάος στην οικογένεια πριν από το πάρτι των 80ών γενεθλίων του Τζακ.",
+   "genres": [
+    "Κωμωδία",
+    "Ρομαντική"
+   ],
+   "director": "John Hamburg",
+   "runtime": 105,
+   "year": 2026
+  },
+  "tt32432428": {
+   "poster": "/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
+   "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+   "genres": [
+    "Δράση",
+    "Κωμωδία"
+   ],
+   "director": "Tommy Wirkola",
+   "runtime": 110,
+   "year": 2026
+  },
   "tt32243339": {
    "poster": "/p6PFYB8TSFrVcF2eFTIt39cL4eK.jpg",
    "overview": "The irreductible Gauls are turned into harmless children after a rare youth elixir accidentally ends up into the magic potion. To find the antidote and save the village from the Romans attack, Asterix and Obelix embark on a crazy journey to the far away Kingdom of Nubia.",
@@ -1800,36 +1844,38 @@
    "runtime": 86,
    "year": 2026
   },
-  "tt7526136": {
-   "poster": "/yzruacxReZckIaAZlfHtp3b15tZ.jpg",
-   "overview": "Όταν το αεροσκάφος τους συντρίβεται στην Αλάσκα, ένας απόμαχος των ειδικών δυνάμεων και ο ειδικά εκπαιδευμένος σκύλος του, βρίσκονται αποκλεισμένοι σε έναν άκρως αφιλόξενο τόπο. Μαζί, θα δώσουν μια σκληρή μάχη επιβίωσης απέναντι στις ακραίες δυνάμεις της φύσης.",
+  "tt31378509": {
+   "poster": "/cro0th0uuU5yJMO8n4jBoHFfiKw.jpg",
+   "overview": "Ως Αυτοκράτορας, ο Πολ Ατρίδης παλεύει με τις συνέπειες της ανόδου του στην εξουσία, καθώς πολιτικές συνωμοσίες και ένας γαλαξιακός ιερός πόλεμος απειλούν το μέλλον που μόνο αυτός μπορεί να προβλέψει.",
+   "genres": [
+    "Επ. Φαντασίας",
+    "Περιπέτεια"
+   ],
+   "director": "Denis Villeneuve",
+   "runtime": 150,
+   "year": 2026
+  },
+  "tt21357150": {
+   "poster": "/uXyxLcY5059G2OA3M8aJP7Zx2l0.jpg",
+   "overview": "Δεκατέσσερις μήνες μετά από τα γεγονότα του Thunderbolts, ομάδες ηρώων από διαφορετικά τρία διαφορετικά σύμπαντα οι Εκδικητές, Γουακαντιανοί και Νέοι Εκδικητές από τη Γη-616, οι Fantastic Four από τη Γη-828, και οι «αρχικοί» X-Men από διαφορετικό σύμπαν συμμαχούν για να αντιμετωπίσουν την υπαρξιακή απειλή του Doctor Doom.",
+   "genres": [
+    "Επ. Φαντασίας",
+    "Δράση",
+    "Περιπέτεια"
+   ],
+   "director": "Joe Russo, Anthony Russo",
+   "runtime": 165,
+   "year": 2026
+  },
+  "tt7734244": {
+   "poster": "/udXvLxC5gAqN8SinemyFBEcHpTf.jpg",
+   "overview": "Μια σύγχρονη οικογένεια μετακομίζει στην εξοχή, όπου τα παιδιά ανακαλύπτουν ένα μαγικό δέντρο με εκκεντρικούς κατοίκους. Μεταφέρονται σε φανταστικές χώρες, αναζωπυρώνοντας τους οικογενειακούς δεσμούς μέσα από περιπέτειες.",
    "genres": [
     "Περιπέτεια",
-    "Θρίλερ"
-   ],
-   "director": "David Ayer",
-   "runtime": 102,
-   "year": 2026
-  },
-  "tt35135723": {
-   "poster": "/daUeNwYAc9SRRLiC6bFeoOWV3MU.jpg",
-   "overview": "In this magical, funny twist on Cinderella, a woodcutter transformed into a chipmunk, a nut-granting tree, and true love help her escape a forced royal wedding.",
-   "genres": [
-    "Κινούμενα Σχέδια",
+    "Οικογενειακή",
     "Φαντασίας"
    ],
-   "director": "Vitaly Shafirov",
-   "runtime": 82,
-   "year": 2026
-  },
-  "tt32432428": {
-   "poster": "/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
-   "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
-   "genres": [
-    "Δράση",
-    "Κωμωδία"
-   ],
-   "director": "Tommy Wirkola",
+   "director": "Ben Gregor",
    "runtime": 110,
    "year": 2026
   },
@@ -1844,14 +1890,60 @@
    "runtime": 120,
    "year": 2026
   },
-  "tt38773219": {
-   "poster": "/7KXcooHQVG6zfRYl2NxzwqQ6f1d.jpg",
-   "overview": "Χριστούγεννα στο βικτωριανό Λονδίνο. Ο Εμπενίζερ Σκρουτζ είναι ένας άκαρδος και φοβερά φιλάργυρος άνθρωπος χωρίς καμία αγάπη για τον συνάνθρωπο του. Αυτά τα Χριστούγεννα, όμως, θα συμβούν πράγματα πέρα από τη φαντασία που θα αλλάξουν για πάντα τη ζωή του.",
+  "tt29634374": {
+   "poster": "/f9muAWuy6QOX6aLtX4la2alQr6n.jpg",
+   "overview": "Αφότου τρεις αστροναύτες επιβιώνουν από μια καταστροφή στο διάστημα, η απρογραμμάτιστη προσγείωσή τους τους αφήνει παγιδευμένους στα συντριπτικά βάθη του ωκεανού, χωρίς καμία επαφή με τον έλεγχο της αποστολής, και ενώ το οξυγόνο τους εξαντλείται ραγδαία. Σε έναν αγώνα δρόμου ενάντια στον χρόνο, όπου κάθε ανάσα μπορεί να είναι η τελευταία τους, το πλήρωμα αντιμετωπίζει αδύνατες επιλογές, αυξανόμενες πιθανότητες και νέους κινδύνους σε αυτή την συναρπαστική ιστορία για το τι κάνουμε όταν αντιμετωπίζουμε τα μεγαλύτερα διακυβεύματα που μπορούμε να φανταστούμε.",
    "genres": [
-    "Φαντασίας",
+    "Επ. Φαντασίας",
+    "Θρίλερ"
+   ],
+   "director": "Martin Owen, Idris Elba",
+   "runtime": 87,
+   "year": 2026
+  },
+  "tt38077943": {
+   "poster": "/hq1LNAutuvC7a1jW1CBLxtKiLVr.jpg",
+   "overview": "Η Μπίλι, μια παρορμητική και αντισυμβατική έφηβη, ανακαλύπτει ότι διαθέτει κρυφές μαγικές δυνάμεις και παρασύρεται σε μια περιπετειώδη διαδρομή γεμάτη εκπλήξεις, μέσα στο αχανές βασίλειο των μαγισσών. Αναγκασμένη να συνεργαστεί με την επιφυλακτική μητέρα της, Άλις, η Μπίλι ανακαλύπτει οικογενειακά μυστικά που μπορεί να αλλάξουν τον κόσμο των μαγισσών για πάντα.",
+   "genres": [
+    "Κινούμενα Σχέδια",
+    "Περιπέτεια",
+    "Φαντασίας"
+   ],
+   "director": "Jason Hand, Fawn Veerasunthorn",
+   "runtime": 103,
+   "year": 2026
+  },
+  "tt32890033": {
+   "poster": "/zyVkAF2ndPODAUGcaBKx5zBjZ1B.jpg",
+   "overview": "Αυτή είναι η ξέφρενη, γελοία και απολύτως αληθινή ιστορία για το πώς τα Minions κατέκτησαν το Χόλιγουντ, έγιναν αστέρες του κινηματογράφου, έχασαν τα πάντα, εξαπέλυσαν τέρατα στον κόσμο και μετά ενώθηκαν για να προσπαθήσουν να σώσουν τον πλανήτη από το χάος που τα ίδια μόλις είχαν δημιουργήσει.",
+   "genres": [
+    "Περιπέτεια",
+    "Κινούμενα Σχέδια",
     "Κωμωδία"
    ],
-   "director": "Ti West",
+   "director": "Pierre Coffin",
+   "runtime": 90,
+   "year": 2026
+  },
+  "tt7526136": {
+   "poster": "/yzruacxReZckIaAZlfHtp3b15tZ.jpg",
+   "overview": "Όταν το αεροσκάφος τους συντρίβεται στην Αλάσκα, ένας απόμαχος των ειδικών δυνάμεων και ο ειδικά εκπαιδευμένος σκύλος του, βρίσκονται αποκλεισμένοι σε έναν άκρως αφιλόξενο τόπο. Μαζί, θα δώσουν μια σκληρή μάχη επιβίωσης απέναντι στις ακραίες δυνάμεις της φύσης.",
+   "genres": [
+    "Περιπέτεια",
+    "Θρίλερ"
+   ],
+   "director": "David Ayer",
+   "runtime": 102,
+   "year": 2026
+  },
+  "tt34491649": {
+   "poster": "/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
+   "overview": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
+   "genres": [
+    "Δράμα",
+    "Θρίλερ"
+   ],
+   "director": "Alejandro Monteverde",
    "runtime": 115,
    "year": 2026
   },
@@ -1867,29 +1959,6 @@
    "runtime": 159,
    "year": 2026
   },
-  "tt38077943": {
-   "poster": "/hq1LNAutuvC7a1jW1CBLxtKiLVr.jpg",
-   "overview": "Η Μπίλι, μια παρορμητική και αντισυμβατική έφηβη, ανακαλύπτει ότι διαθέτει κρυφές μαγικές δυνάμεις και παρασύρεται σε μια περιπετειώδη διαδρομή γεμάτη εκπλήξεις, μέσα στο αχανές βασίλειο των μαγισσών. Αναγκασμένη να συνεργαστεί με την επιφυλακτική μητέρα της, Άλις, η Μπίλι ανακαλύπτει οικογενειακά μυστικά που μπορεί να αλλάξουν τον κόσμο των μαγισσών για πάντα.",
-   "genres": [
-    "Κινούμενα Σχέδια",
-    "Περιπέτεια",
-    "Φαντασίας"
-   ],
-   "director": "Jason Hand, Fawn Veerasunthorn",
-   "runtime": 103,
-   "year": 2026
-  },
-  "tt29634374": {
-   "poster": "/f9muAWuy6QOX6aLtX4la2alQr6n.jpg",
-   "overview": "Αφότου τρεις αστροναύτες επιβιώνουν από μια καταστροφή στο διάστημα, η απρογραμμάτιστη προσγείωσή τους τους αφήνει παγιδευμένους στα συντριπτικά βάθη του ωκεανού, χωρίς καμία επαφή με τον έλεγχο της αποστολής, και ενώ το οξυγόνο τους εξαντλείται ραγδαία. Σε έναν αγώνα δρόμου ενάντια στον χρόνο, όπου κάθε ανάσα μπορεί να είναι η τελευταία τους, το πλήρωμα αντιμετωπίζει αδύνατες επιλογές, αυξανόμενες πιθανότητες και νέους κινδύνους σε αυτή την συναρπαστική ιστορία για το τι κάνουμε όταν αντιμετωπίζουμε τα μεγαλύτερα διακυβεύματα που μπορούμε να φανταστούμε.",
-   "genres": [
-    "Επ. Φαντασίας",
-    "Θρίλερ"
-   ],
-   "director": "Martin Owen, Idris Elba",
-   "runtime": 87,
-   "year": 2026
-  },
   "tt15239678": {
    "poster": "/eiCLY8EZv8LbknAhHLccmkhPm5r.jpg",
    "overview": "Το Dune: Μέρος Δεύτερο εξερευνεί το συναρπαστικό ταξίδι του Πολ Ατρείδη, τη στιγμή που βρίσκεται ξανά με την Τσάνι και τους Φρέμεν, και ενώ πολεμά για να πάρει εκδίκηση από όσους συνωμότησαν για να καταστρέψουν την οικογένειά του. Διχασμένος - καθώς πρέπει να επιλέξει ανάμεσα στον έρωτα της ζωής του και το πεπρωμένο του ορατού σύμπαντος - ο Πολ θα αποτολμήσει να αλλάξει ένα φρικτό μέλλον που μόνο ο ίδιος μπορεί να προβλέψει.",
@@ -1900,75 +1969,6 @@
    "director": "Denis Villeneuve",
    "runtime": 166,
    "year": 2024
-  },
-  "tt32890033": {
-   "poster": "/zyVkAF2ndPODAUGcaBKx5zBjZ1B.jpg",
-   "overview": "Αυτή είναι η ξέφρενη, γελοία και απολύτως αληθινή ιστορία για το πώς τα Minions κατέκτησαν το Χόλιγουντ, έγιναν αστέρες του κινηματογράφου, έχασαν τα πάντα, εξαπέλυσαν τέρατα στον κόσμο και μετά ενώθηκαν για να προσπαθήσουν να σώσουν τον πλανήτη από το χάος που τα ίδια μόλις είχαν δημιουργήσει.",
-   "genres": [
-    "Περιπέτεια",
-    "Κινούμενα Σχέδια",
-    "Κωμωδία"
-   ],
-   "director": "Pierre Coffin",
-   "runtime": 90,
-   "year": 2026
-  },
-  "tt34491649": {
-   "poster": "/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
-   "overview": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
-   "genres": [
-    "Δράμα",
-    "Θρίλερ"
-   ],
-   "director": "Alejandro Monteverde",
-   "runtime": 115,
-   "year": 2026
-  },
-  "tt34966140": {
-   "poster": "/qaptfPOoUopjLz07bjcK536mND0.jpg",
-   "overview": "Ο Χένρι, γιος του Γκρεγκ και της Παμ Φόκερ, στοχεύει να παντρευτεί την Ολίβια, μια ισχυρογνώμων πρώην διαπραγματεύτρια ομήρων που φαίνεται να είναι εντελώς αταίριαστη με τον Γκρεγκ. Προς έκπληξη του Γκρεγκ, ο πεθερός του Τζακ Μπερνς συμπαθεί την Ολίβια, και η άνευ προηγουμένου άνοδός της στον Κύκλο Εμπιστοσύνης του προκαλεί χάος στην οικογένεια πριν από το πάρτι των 80ών γενεθλίων του Τζακ.",
-   "genres": [
-    "Κωμωδία",
-    "Ρομαντική"
-   ],
-   "director": "John Hamburg",
-   "runtime": 105,
-   "year": 2026
-  },
-  "tt7734244": {
-   "poster": "/udXvLxC5gAqN8SinemyFBEcHpTf.jpg",
-   "overview": "Μια σύγχρονη οικογένεια μετακομίζει στην εξοχή, όπου τα παιδιά ανακαλύπτουν ένα μαγικό δέντρο με εκκεντρικούς κατοίκους. Μεταφέρονται σε φανταστικές χώρες, αναζωπυρώνοντας τους οικογενειακούς δεσμούς μέσα από περιπέτειες.",
-   "genres": [
-    "Περιπέτεια",
-    "Οικογενειακή",
-    "Φαντασίας"
-   ],
-   "director": "Ben Gregor",
-   "runtime": 110,
-   "year": 2026
-  },
-  "tt21357150": {
-   "poster": "/uXyxLcY5059G2OA3M8aJP7Zx2l0.jpg",
-   "overview": "Δεκατέσσερις μήνες μετά από τα γεγονότα του Thunderbolts, ομάδες ηρώων από διαφορετικά τρία διαφορετικά σύμπαντα οι Εκδικητές, Γουακαντιανοί και Νέοι Εκδικητές από τη Γη-616, οι Fantastic Four από τη Γη-828, και οι «αρχικοί» X-Men από διαφορετικό σύμπαν συμμαχούν για να αντιμετωπίσουν την υπαρξιακή απειλή του Doctor Doom.",
-   "genres": [
-    "Επ. Φαντασίας",
-    "Δράση",
-    "Περιπέτεια"
-   ],
-   "director": "Joe Russo, Anthony Russo",
-   "runtime": 165,
-   "year": 2026
-  },
-  "tt31378509": {
-   "poster": "/cro0th0uuU5yJMO8n4jBoHFfiKw.jpg",
-   "overview": "Ως Αυτοκράτορας, ο Πολ Ατρίδης παλεύει με τις συνέπειες της ανόδου του στην εξουσία, καθώς πολιτικές συνωμοσίες και ένας γαλαξιακός ιερός πόλεμος απειλούν το μέλλον που μόνο αυτός μπορεί να προβλέψει.",
-   "genres": [
-    "Επ. Φαντασίας",
-    "Περιπέτεια"
-   ],
-   "director": "Denis Villeneuve",
-   "runtime": 150,
-   "year": 2026
   }
  }
 }
